@@ -1163,7 +1163,7 @@ MonoBehaviour:
   _monoscopic: 0
   _sharpenType: 0
   _disableRecording: 0
-  _enableDynamicResolution: 0
+  _enableDynamicResolution: 1
   minDynamicResolutionScale: 1
   maxDynamicResolutionScale: 1
   quest2MinDynamicResolutionScale: 0.7
@@ -1809,7 +1809,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3537950918014040202, guid: 260b4b557786a54438e62642524accfa, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -0.925
+      value: -0.8774
       objectReference: {fileID: 0}
     - target: {fileID: 3537950918014040202, guid: 260b4b557786a54438e62642524accfa, type: 3}
       propertyPath: m_LocalPosition.y

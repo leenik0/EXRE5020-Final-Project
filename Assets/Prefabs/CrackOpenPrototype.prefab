@@ -246,7 +246,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Meta.XR.BuildingBlocks::Meta.XR.BuildingBlocks.BuildingBlock
   blockId: f8766c17-aaf8-4b55-9431-de8deea83842
-  instanceId: b91f641e-99d0-412d-9982-e0a20e5bb020
+  instanceId: c2301473-a2ae-450c-b953-ac8a6e7d2ebd
   version: 1
   installationRoutineCheckpoint:
     _installationRoutineId: f8338144-8280-4ff6-9455-ae2bb9c20fe8
@@ -380,6 +380,7 @@ MonoBehaviour:
   rightGrabInteraction: {fileID: 3360179579646108945}
   maxTravelDistance: 0.3
   openThreshold: 0.9
+  voidSurface: {fileID: 8227805703351425390}
 --- !u!1 &3301006357137429573
 GameObject:
   m_ObjectHideFlags: 0
@@ -391,7 +392,6 @@ GameObject:
   - component: {fileID: 8227805703351425390}
   - component: {fileID: 1482220657050816702}
   - component: {fileID: 1489108482158965012}
-  - component: {fileID: 4949414680660702502}
   m_Layer: 0
   m_Name: VoidSurface
   m_TagString: Untagged
@@ -409,7 +409,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0.05, y: 1.4, z: 0.71}
-  m_LocalScale: {x: 0.12, y: 0.35, z: 1}
+  m_LocalScale: {x: 0.12, y: 0.9, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 3537950918014040202}
@@ -447,7 +447,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 11d2f2f196366f745b8783445a89e4b5, type: 2}
+  - {fileID: 2100000, guid: b0d0f1777398f5c4787872a19ce96156, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -471,28 +471,6 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
---- !u!64 &4949414680660702502
-MeshCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 3301006357137429573}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 5
-  m_Convex: 0
-  m_CookingOptions: 30
-  m_Mesh: {fileID: 10210, guid: 0000000000000000e000000000000000, type: 0}
 --- !u!1 &3360179579646108945
 GameObject:
   m_ObjectHideFlags: 0
@@ -540,7 +518,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Meta.XR.BuildingBlocks::Meta.XR.BuildingBlocks.BuildingBlock
   blockId: f8766c17-aaf8-4b55-9431-de8deea83842
-  instanceId: 3e090032-5adf-4bf5-b086-bca8febb61d5
+  instanceId: 8d427cb2-8aba-4996-95ff-6256485d1e0e
   version: 1
   installationRoutineCheckpoint:
     _installationRoutineId: f8338144-8280-4ff6-9455-ae2bb9c20fe8
