@@ -1,4 +1,5 @@
 using UnityEngine;
+using System.Collections;
 
 public class CrackOpening : MonoBehaviour
 {
@@ -13,11 +14,18 @@ public class CrackOpening : MonoBehaviour
 
     [SerializeField] private Transform voidSurface;
 
+    [SerializeField] private GameObject puzzleAnchor;
+
+    [SerializeField] private float closingDelay = 0.75f;
+    [SerializeField] private float closingDuration = 1.5f;
+
     private float leftStartX;
     private float rightStartX;
     private bool isOpen = false;
     private float initialSeparation;
     private MeshRenderer voidRenderer;
+
+    private bool isClosing = false;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
@@ -28,6 +36,7 @@ public class CrackOpening : MonoBehaviour
         voidRenderer = voidSurface.GetComponent<MeshRenderer>();
 
         UpdateVoidSurface();
+        puzzleAnchor.SetActive(false);
     }
 
     // Update is called once per frame
@@ -49,6 +58,7 @@ public class CrackOpening : MonoBehaviour
         {
             isOpen = true;
             LockCrackOpen();
+            puzzleAnchor.SetActive(true);
             // Optionally, you can add any additional logic here when the crack is fully open
         }
     }
@@ -98,6 +108,55 @@ public class CrackOpening : MonoBehaviour
         Debug.Log("Crack locked open");
     }
 
+    public void ClosePortal()
+    {
+        if (!isOpen || isClosing)
+         return;
+
+        isClosing = true;
+        StartCoroutine(ClosePortalRoutine());
+    }
+
+    private IEnumerator ClosePortalRoutine()
+    {
+        yield return new WaitForSeconds(closingDelay);
+
+        puzzleAnchor.SetActive(false);
+
+        Vector3 leftFrom = leftEdge.localPosition;
+        Vector3 rightFrom = rightEdge.localPosition;
+
+        Vector3 leftTarget = leftFrom;
+        leftTarget.x = leftStartX;
+
+        Vector3 rightTarget = rightFrom;
+        rightTarget.x = rightStartX;
+
+        float elapsed = 0f;
+
+        while (elapsed < closingDuration)
+        {
+            elapsed += Time.deltaTime;
+
+            float t = Mathf.Clamp01(elapsed / closingDuration);
+            t = Mathf.SmoothStep(0f, 1f, t);
+
+            leftEdge.localPosition = Vector3.Lerp(
+                leftFrom, leftTarget, t);
+
+            rightEdge.localPosition = Vector3.Lerp(
+                rightFrom, rightTarget, t);
+
+            yield return null;
+        }
+
+        leftEdge.localPosition = leftTarget;
+        rightEdge.localPosition = rightTarget;
+
+        UpdateVoidSurface();
+
+        Debug.Log("Portal Closed!");
+    }
 
     
 }

@@ -26,7 +26,7 @@ Transform:
   m_GameObject: {fileID: 3961348992129061628}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 2.67124, y: -1.13, z: -2.4239}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -69,15 +69,15 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 9203064414034216643, guid: 7dfb25083bde7ec45baa87b8ecb19de0, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 0.05952096
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 9203064414034216643, guid: 7dfb25083bde7ec45baa87b8ecb19de0, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0.24574101
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 9203064414034216643, guid: 7dfb25083bde7ec45baa87b8ecb19de0, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 1.5747392
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 9203064414034216643, guid: 7dfb25083bde7ec45baa87b8ecb19de0, type: 3}
       propertyPath: m_LocalRotation.w
@@ -110,48 +110,1064 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 7970836092333100942, guid: 7dfb25083bde7ec45baa87b8ecb19de0, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 3604168348718566510}
+    - targetCorrespondingSourceObject: {fileID: 7970836092333100942, guid: 7dfb25083bde7ec45baa87b8ecb19de0, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 8983808949326321158}
+    - targetCorrespondingSourceObject: {fileID: 1306573283673423324, guid: 7dfb25083bde7ec45baa87b8ecb19de0, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 654144537506496276}
+    - targetCorrespondingSourceObject: {fileID: 1306573283673423324, guid: 7dfb25083bde7ec45baa87b8ecb19de0, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 2705265118907830433}
+    - targetCorrespondingSourceObject: {fileID: 3665989945638127880, guid: 7dfb25083bde7ec45baa87b8ecb19de0, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 296739997391055178}
+    - targetCorrespondingSourceObject: {fileID: 3665989945638127880, guid: 7dfb25083bde7ec45baa87b8ecb19de0, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 5378503373347293146}
+    - targetCorrespondingSourceObject: {fileID: 6092648232377956851, guid: 7dfb25083bde7ec45baa87b8ecb19de0, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 91790834255309540}
+    - targetCorrespondingSourceObject: {fileID: 6092648232377956851, guid: 7dfb25083bde7ec45baa87b8ecb19de0, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 3652312900133213527}
+    - targetCorrespondingSourceObject: {fileID: 2408035718750516800, guid: 7dfb25083bde7ec45baa87b8ecb19de0, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 8132644024147389774}
+    - targetCorrespondingSourceObject: {fileID: 2408035718750516800, guid: 7dfb25083bde7ec45baa87b8ecb19de0, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 3821973324338562257}
+    - targetCorrespondingSourceObject: {fileID: 4529531959748477506, guid: 7dfb25083bde7ec45baa87b8ecb19de0, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 8191918162652177777}
+    - targetCorrespondingSourceObject: {fileID: 4529531959748477506, guid: 7dfb25083bde7ec45baa87b8ecb19de0, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 7827275851563618244}
+    - targetCorrespondingSourceObject: {fileID: 4007047616071760786, guid: 7dfb25083bde7ec45baa87b8ecb19de0, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 439815843118039037}
+    - targetCorrespondingSourceObject: {fileID: 4007047616071760786, guid: 7dfb25083bde7ec45baa87b8ecb19de0, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 8475453851877654705}
+    - targetCorrespondingSourceObject: {fileID: 867113799310661056, guid: 7dfb25083bde7ec45baa87b8ecb19de0, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 6543873166798747775}
+    - targetCorrespondingSourceObject: {fileID: 867113799310661056, guid: 7dfb25083bde7ec45baa87b8ecb19de0, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 8908468566831354665}
   m_SourcePrefab: {fileID: 100100000, guid: 7dfb25083bde7ec45baa87b8ecb19de0, type: 3}
 --- !u!1 &71002636614128209 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 867113799310661056, guid: 7dfb25083bde7ec45baa87b8ecb19de0, type: 3}
   m_PrefabInstance: {fileID: 933612836247046033}
   m_PrefabAsset: {fileID: 0}
+--- !u!23 &6543873166798747775
+MeshRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 71002636614128209}
+  m_Enabled: 1
+  m_CastShadows: 1
+  m_ReceiveShadows: 1
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 2
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: 2f0a0f8f608ebf34bb7bdc283b7bbd07, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_MaskInteraction: 0
+  m_AdditionalVertexStreams: {fileID: 0}
+--- !u!114 &8908468566831354665
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 71002636614128209}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1464721f2283eb14e94a33e812b47be4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Oculus.Interaction::Oculus.Interaction.InteractableUnityEventWrapper
+  _interactableView: {fileID: 7882702689720199133}
+  _whenHover:
+    m_PersistentCalls:
+      m_Calls: []
+  _whenUnhover:
+    m_PersistentCalls:
+      m_Calls: []
+  _whenSelect:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 2537335768186386520}
+        m_TargetAssemblyTypeName: PuzzleBehavior, Assembly-CSharp
+        m_MethodName: addPiece
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+  _whenUnselect:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 2537335768186386520}
+        m_TargetAssemblyTypeName: PuzzleBehavior, Assembly-CSharp
+        m_MethodName: removePiece
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+  _whenInteractorViewAdded:
+    m_PersistentCalls:
+      m_Calls: []
+  _whenInteractorViewRemoved:
+    m_PersistentCalls:
+      m_Calls: []
+  _whenSelectingInteractorViewAdded:
+    m_PersistentCalls:
+      m_Calls: []
+  _whenSelectingInteractorViewRemoved:
+    m_PersistentCalls:
+      m_Calls: []
+--- !u!114 &332248974918832239 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 605937848256190462, guid: 7dfb25083bde7ec45baa87b8ecb19de0, type: 3}
+  m_PrefabInstance: {fileID: 933612836247046033}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6375325364357217890}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 06bd28341d3e86a4c8ab52b1a0269c7b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Oculus.Interaction::Oculus.Interaction.SnapInteractable
+--- !u!114 &2214519783125386176 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 1319367704771265617, guid: 7dfb25083bde7ec45baa87b8ecb19de0, type: 3}
+  m_PrefabInstance: {fileID: 933612836247046033}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3287579726366093777}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 06bd28341d3e86a4c8ab52b1a0269c7b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Oculus.Interaction::Oculus.Interaction.SnapInteractable
 --- !u!1 &2221746411527912013 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 1306573283673423324, guid: 7dfb25083bde7ec45baa87b8ecb19de0, type: 3}
   m_PrefabInstance: {fileID: 933612836247046033}
   m_PrefabAsset: {fileID: 0}
+--- !u!23 &654144537506496276
+MeshRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2221746411527912013}
+  m_Enabled: 1
+  m_CastShadows: 1
+  m_ReceiveShadows: 1
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 2
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: 2f0a0f8f608ebf34bb7bdc283b7bbd07, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_MaskInteraction: 0
+  m_AdditionalVertexStreams: {fileID: 0}
+--- !u!114 &2705265118907830433
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2221746411527912013}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1464721f2283eb14e94a33e812b47be4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Oculus.Interaction::Oculus.Interaction.InteractableUnityEventWrapper
+  _interactableView: {fileID: 3361362801353538150}
+  _whenHover:
+    m_PersistentCalls:
+      m_Calls: []
+  _whenUnhover:
+    m_PersistentCalls:
+      m_Calls: []
+  _whenSelect:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 2537335768186386520}
+        m_TargetAssemblyTypeName: PuzzleBehavior, Assembly-CSharp
+        m_MethodName: addPiece
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+  _whenUnselect:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 2537335768186386520}
+        m_TargetAssemblyTypeName: PuzzleBehavior, Assembly-CSharp
+        m_MethodName: removePiece
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+  _whenInteractorViewAdded:
+    m_PersistentCalls:
+      m_Calls: []
+  _whenInteractorViewRemoved:
+    m_PersistentCalls:
+      m_Calls: []
+  _whenSelectingInteractorViewAdded:
+    m_PersistentCalls:
+      m_Calls: []
+  _whenSelectingInteractorViewRemoved:
+    m_PersistentCalls:
+      m_Calls: []
 --- !u!1 &3287579726366093777 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 2408035718750516800, guid: 7dfb25083bde7ec45baa87b8ecb19de0, type: 3}
   m_PrefabInstance: {fileID: 933612836247046033}
   m_PrefabAsset: {fileID: 0}
+--- !u!23 &8132644024147389774
+MeshRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3287579726366093777}
+  m_Enabled: 1
+  m_CastShadows: 1
+  m_ReceiveShadows: 1
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 2
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: 2f0a0f8f608ebf34bb7bdc283b7bbd07, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_MaskInteraction: 0
+  m_AdditionalVertexStreams: {fileID: 0}
+--- !u!114 &3821973324338562257
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3287579726366093777}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1464721f2283eb14e94a33e812b47be4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Oculus.Interaction::Oculus.Interaction.InteractableUnityEventWrapper
+  _interactableView: {fileID: 2214519783125386176}
+  _whenHover:
+    m_PersistentCalls:
+      m_Calls: []
+  _whenUnhover:
+    m_PersistentCalls:
+      m_Calls: []
+  _whenSelect:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 2537335768186386520}
+        m_TargetAssemblyTypeName: PuzzleBehavior, Assembly-CSharp
+        m_MethodName: addPiece
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+  _whenUnselect:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 2537335768186386520}
+        m_TargetAssemblyTypeName: PuzzleBehavior, Assembly-CSharp
+        m_MethodName: removePiece
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+  _whenInteractorViewAdded:
+    m_PersistentCalls:
+      m_Calls: []
+  _whenInteractorViewRemoved:
+    m_PersistentCalls:
+      m_Calls: []
+  _whenSelectingInteractorViewAdded:
+    m_PersistentCalls:
+      m_Calls: []
+  _whenSelectingInteractorViewRemoved:
+    m_PersistentCalls:
+      m_Calls: []
+--- !u!114 &3361362801353538150 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 2472808544318242295, guid: 7dfb25083bde7ec45baa87b8ecb19de0, type: 3}
+  m_PrefabInstance: {fileID: 933612836247046033}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2221746411527912013}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 06bd28341d3e86a4c8ab52b1a0269c7b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Oculus.Interaction::Oculus.Interaction.SnapInteractable
 --- !u!1 &3614414387228853715 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 4529531959748477506, guid: 7dfb25083bde7ec45baa87b8ecb19de0, type: 3}
   m_PrefabInstance: {fileID: 933612836247046033}
   m_PrefabAsset: {fileID: 0}
+--- !u!23 &8191918162652177777
+MeshRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3614414387228853715}
+  m_Enabled: 1
+  m_CastShadows: 1
+  m_ReceiveShadows: 1
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 2
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: 2f0a0f8f608ebf34bb7bdc283b7bbd07, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_MaskInteraction: 0
+  m_AdditionalVertexStreams: {fileID: 0}
+--- !u!114 &7827275851563618244
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3614414387228853715}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1464721f2283eb14e94a33e812b47be4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Oculus.Interaction::Oculus.Interaction.InteractableUnityEventWrapper
+  _interactableView: {fileID: 4659394327879611534}
+  _whenHover:
+    m_PersistentCalls:
+      m_Calls: []
+  _whenUnhover:
+    m_PersistentCalls:
+      m_Calls: []
+  _whenSelect:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 2537335768186386520}
+        m_TargetAssemblyTypeName: PuzzleBehavior, Assembly-CSharp
+        m_MethodName: addPiece
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+  _whenUnselect:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 2537335768186386520}
+        m_TargetAssemblyTypeName: PuzzleBehavior, Assembly-CSharp
+        m_MethodName: removePiece
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+  _whenInteractorViewAdded:
+    m_PersistentCalls:
+      m_Calls: []
+  _whenInteractorViewRemoved:
+    m_PersistentCalls:
+      m_Calls: []
+  _whenSelectingInteractorViewAdded:
+    m_PersistentCalls:
+      m_Calls: []
+  _whenSelectingInteractorViewRemoved:
+    m_PersistentCalls:
+      m_Calls: []
 --- !u!1 &4282711581257137155 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 4007047616071760786, guid: 7dfb25083bde7ec45baa87b8ecb19de0, type: 3}
   m_PrefabInstance: {fileID: 933612836247046033}
   m_PrefabAsset: {fileID: 0}
+--- !u!23 &439815843118039037
+MeshRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4282711581257137155}
+  m_Enabled: 1
+  m_CastShadows: 1
+  m_ReceiveShadows: 1
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 2
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: 2f0a0f8f608ebf34bb7bdc283b7bbd07, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_MaskInteraction: 0
+  m_AdditionalVertexStreams: {fileID: 0}
+--- !u!114 &8475453851877654705
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4282711581257137155}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1464721f2283eb14e94a33e812b47be4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Oculus.Interaction::Oculus.Interaction.InteractableUnityEventWrapper
+  _interactableView: {fileID: 4859623702220459347}
+  _whenHover:
+    m_PersistentCalls:
+      m_Calls: []
+  _whenUnhover:
+    m_PersistentCalls:
+      m_Calls: []
+  _whenSelect:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 2537335768186386520}
+        m_TargetAssemblyTypeName: PuzzleBehavior, Assembly-CSharp
+        m_MethodName: addPiece
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+  _whenUnselect:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 2537335768186386520}
+        m_TargetAssemblyTypeName: PuzzleBehavior, Assembly-CSharp
+        m_MethodName: removePiece
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+  _whenInteractorViewAdded:
+    m_PersistentCalls:
+      m_Calls: []
+  _whenInteractorViewRemoved:
+    m_PersistentCalls:
+      m_Calls: []
+  _whenSelectingInteractorViewAdded:
+    m_PersistentCalls:
+      m_Calls: []
+  _whenSelectingInteractorViewRemoved:
+    m_PersistentCalls:
+      m_Calls: []
 --- !u!1 &4473461477816798873 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 3665989945638127880, guid: 7dfb25083bde7ec45baa87b8ecb19de0, type: 3}
   m_PrefabInstance: {fileID: 933612836247046033}
   m_PrefabAsset: {fileID: 0}
+--- !u!23 &296739997391055178
+MeshRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4473461477816798873}
+  m_Enabled: 1
+  m_CastShadows: 1
+  m_ReceiveShadows: 1
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 2
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: 2f0a0f8f608ebf34bb7bdc283b7bbd07, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_MaskInteraction: 0
+  m_AdditionalVertexStreams: {fileID: 0}
+--- !u!114 &5378503373347293146
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4473461477816798873}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1464721f2283eb14e94a33e812b47be4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Oculus.Interaction::Oculus.Interaction.InteractableUnityEventWrapper
+  _interactableView: {fileID: 6946668553277178256}
+  _whenHover:
+    m_PersistentCalls:
+      m_Calls: []
+  _whenUnhover:
+    m_PersistentCalls:
+      m_Calls: []
+  _whenSelect:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 2537335768186386520}
+        m_TargetAssemblyTypeName: PuzzleBehavior, Assembly-CSharp
+        m_MethodName: addPiece
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+  _whenUnselect:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 2537335768186386520}
+        m_TargetAssemblyTypeName: PuzzleBehavior, Assembly-CSharp
+        m_MethodName: removePiece
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+  _whenInteractorViewAdded:
+    m_PersistentCalls:
+      m_Calls: []
+  _whenInteractorViewRemoved:
+    m_PersistentCalls:
+      m_Calls: []
+  _whenSelectingInteractorViewAdded:
+    m_PersistentCalls:
+      m_Calls: []
+  _whenSelectingInteractorViewRemoved:
+    m_PersistentCalls:
+      m_Calls: []
+--- !u!114 &4659394327879611534 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 5502736400358568735, guid: 7dfb25083bde7ec45baa87b8ecb19de0, type: 3}
+  m_PrefabInstance: {fileID: 933612836247046033}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3614414387228853715}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 06bd28341d3e86a4c8ab52b1a0269c7b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Oculus.Interaction::Oculus.Interaction.SnapInteractable
+--- !u!114 &4859623702220459347 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 5729706752311249602, guid: 7dfb25083bde7ec45baa87b8ecb19de0, type: 3}
+  m_PrefabInstance: {fileID: 933612836247046033}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4282711581257137155}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 06bd28341d3e86a4c8ab52b1a0269c7b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Oculus.Interaction::Oculus.Interaction.SnapInteractable
 --- !u!1 &6375325364357217890 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 6092648232377956851, guid: 7dfb25083bde7ec45baa87b8ecb19de0, type: 3}
   m_PrefabInstance: {fileID: 933612836247046033}
   m_PrefabAsset: {fileID: 0}
+--- !u!23 &91790834255309540
+MeshRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6375325364357217890}
+  m_Enabled: 1
+  m_CastShadows: 1
+  m_ReceiveShadows: 1
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 2
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: 2f0a0f8f608ebf34bb7bdc283b7bbd07, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_MaskInteraction: 0
+  m_AdditionalVertexStreams: {fileID: 0}
+--- !u!114 &3652312900133213527
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6375325364357217890}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1464721f2283eb14e94a33e812b47be4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Oculus.Interaction::Oculus.Interaction.InteractableUnityEventWrapper
+  _interactableView: {fileID: 332248974918832239}
+  _whenHover:
+    m_PersistentCalls:
+      m_Calls: []
+  _whenUnhover:
+    m_PersistentCalls:
+      m_Calls: []
+  _whenSelect:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 2537335768186386520}
+        m_TargetAssemblyTypeName: PuzzleBehavior, Assembly-CSharp
+        m_MethodName: addPiece
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+  _whenUnselect:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 2537335768186386520}
+        m_TargetAssemblyTypeName: PuzzleBehavior, Assembly-CSharp
+        m_MethodName: removePiece
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+  _whenInteractorViewAdded:
+    m_PersistentCalls:
+      m_Calls: []
+  _whenInteractorViewRemoved:
+    m_PersistentCalls:
+      m_Calls: []
+  _whenSelectingInteractorViewAdded:
+    m_PersistentCalls:
+      m_Calls: []
+  _whenSelectingInteractorViewRemoved:
+    m_PersistentCalls:
+      m_Calls: []
+--- !u!114 &6722178273019476821 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 5889901732882595012, guid: 7dfb25083bde7ec45baa87b8ecb19de0, type: 3}
+  m_PrefabInstance: {fileID: 933612836247046033}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7091694814472734751}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 06bd28341d3e86a4c8ab52b1a0269c7b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Oculus.Interaction::Oculus.Interaction.SnapInteractable
+--- !u!114 &6946668553277178256 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 7823700138831283713, guid: 7dfb25083bde7ec45baa87b8ecb19de0, type: 3}
+  m_PrefabInstance: {fileID: 933612836247046033}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4473461477816798873}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 06bd28341d3e86a4c8ab52b1a0269c7b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Oculus.Interaction::Oculus.Interaction.SnapInteractable
 --- !u!1 &7091694814472734751 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 7970836092333100942, guid: 7dfb25083bde7ec45baa87b8ecb19de0, type: 3}
   m_PrefabInstance: {fileID: 933612836247046033}
   m_PrefabAsset: {fileID: 0}
+--- !u!23 &3604168348718566510
+MeshRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7091694814472734751}
+  m_Enabled: 1
+  m_CastShadows: 1
+  m_ReceiveShadows: 1
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 2
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: 2f0a0f8f608ebf34bb7bdc283b7bbd07, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_MaskInteraction: 0
+  m_AdditionalVertexStreams: {fileID: 0}
+--- !u!114 &8983808949326321158
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7091694814472734751}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1464721f2283eb14e94a33e812b47be4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Oculus.Interaction::Oculus.Interaction.InteractableUnityEventWrapper
+  _interactableView: {fileID: 6722178273019476821}
+  _whenHover:
+    m_PersistentCalls:
+      m_Calls: []
+  _whenUnhover:
+    m_PersistentCalls:
+      m_Calls: []
+  _whenSelect:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 2537335768186386520}
+        m_TargetAssemblyTypeName: PuzzleBehavior, Assembly-CSharp
+        m_MethodName: addPiece
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+  _whenUnselect:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 2537335768186386520}
+        m_TargetAssemblyTypeName: PuzzleBehavior, Assembly-CSharp
+        m_MethodName: removePiece
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+  _whenInteractorViewAdded:
+    m_PersistentCalls:
+      m_Calls: []
+  _whenInteractorViewRemoved:
+    m_PersistentCalls:
+      m_Calls: []
+  _whenSelectingInteractorViewAdded:
+    m_PersistentCalls:
+      m_Calls: []
+  _whenSelectingInteractorViewRemoved:
+    m_PersistentCalls:
+      m_Calls: []
+--- !u!114 &7882702689720199133 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 7030162695668752460, guid: 7dfb25083bde7ec45baa87b8ecb19de0, type: 3}
+  m_PrefabInstance: {fileID: 933612836247046033}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 71002636614128209}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 06bd28341d3e86a4c8ab52b1a0269c7b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Oculus.Interaction::Oculus.Interaction.SnapInteractable
 --- !u!4 &8305484055735714130 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 9203064414034216643, guid: 7dfb25083bde7ec45baa87b8ecb19de0, type: 3}
@@ -165,21 +1181,85 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 6780710863800766821}
     m_Modifications:
+    - target: {fileID: 1398021349148027755, guid: 73d141cdccda33440a466d345a165fd6, type: 3}
+      propertyPath: instanceId
+      value: 20010a6e-bacb-4a88-8ebb-41598c1cb91c
+      objectReference: {fileID: 0}
+    - target: {fileID: 3486650561463797445, guid: 73d141cdccda33440a466d345a165fd6, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3486650561463797445, guid: 73d141cdccda33440a466d345a165fd6, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.3
+      objectReference: {fileID: 0}
+    - target: {fileID: 3703544782240762317, guid: 73d141cdccda33440a466d345a165fd6, type: 3}
+      propertyPath: instanceId
+      value: d4dbfd09-ee45-40f3-9e86-dfe774976aa8
+      objectReference: {fileID: 0}
+    - target: {fileID: 4075436696036248162, guid: 73d141cdccda33440a466d345a165fd6, type: 3}
+      propertyPath: instanceId
+      value: 19de42c6-4b5e-4384-9196-6c2c7c86c167
+      objectReference: {fileID: 0}
+    - target: {fileID: 4284951745273528335, guid: 73d141cdccda33440a466d345a165fd6, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0.25
+      objectReference: {fileID: 0}
+    - target: {fileID: 4284951745273528335, guid: 73d141cdccda33440a466d345a165fd6, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.05
+      objectReference: {fileID: 0}
+    - target: {fileID: 4563428660325070123, guid: 73d141cdccda33440a466d345a165fd6, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0.25
+      objectReference: {fileID: 0}
+    - target: {fileID: 4563428660325070123, guid: 73d141cdccda33440a466d345a165fd6, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -0.2
+      objectReference: {fileID: 0}
+    - target: {fileID: 4870285334674052243, guid: 73d141cdccda33440a466d345a165fd6, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4870285334674052243, guid: 73d141cdccda33440a466d345a165fd6, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -0.2
+      objectReference: {fileID: 0}
+    - target: {fileID: 4941480475164407806, guid: 73d141cdccda33440a466d345a165fd6, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0.25
+      objectReference: {fileID: 0}
+    - target: {fileID: 4941480475164407806, guid: 73d141cdccda33440a466d345a165fd6, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.3
+      objectReference: {fileID: 0}
+    - target: {fileID: 5031875020244348060, guid: 73d141cdccda33440a466d345a165fd6, type: 3}
+      propertyPath: instanceId
+      value: 83649088-6d5d-4961-b61f-7a1e156cb687
+      objectReference: {fileID: 0}
+    - target: {fileID: 5468569935112214345, guid: 73d141cdccda33440a466d345a165fd6, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5468569935112214345, guid: 73d141cdccda33440a466d345a165fd6, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.05
+      objectReference: {fileID: 0}
     - target: {fileID: 5522561931223764803, guid: 73d141cdccda33440a466d345a165fd6, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 0.05952096
+      value: 1.2538527
       objectReference: {fileID: 0}
     - target: {fileID: 5522561931223764803, guid: 73d141cdccda33440a466d345a165fd6, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0.24574101
+      value: 0.32800007
       objectReference: {fileID: 0}
     - target: {fileID: 5522561931223764803, guid: 73d141cdccda33440a466d345a165fd6, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 1.5747392
+      value: 0.060923815
       objectReference: {fileID: 0}
     - target: {fileID: 5522561931223764803, guid: 73d141cdccda33440a466d345a165fd6, type: 3}
       propertyPath: m_LocalRotation.w
-      value: 1
+      value: 0.96777564
       objectReference: {fileID: 0}
     - target: {fileID: 5522561931223764803, guid: 73d141cdccda33440a466d345a165fd6, type: 3}
       propertyPath: m_LocalRotation.x
@@ -187,7 +1267,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5522561931223764803, guid: 73d141cdccda33440a466d345a165fd6, type: 3}
       propertyPath: m_LocalRotation.y
-      value: -0
+      value: 0.2518143
       objectReference: {fileID: 0}
     - target: {fileID: 5522561931223764803, guid: 73d141cdccda33440a466d345a165fd6, type: 3}
       propertyPath: m_LocalRotation.z
@@ -199,15 +1279,47 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5522561931223764803, guid: 73d141cdccda33440a466d345a165fd6, type: 3}
       propertyPath: m_LocalEulerAnglesHint.y
-      value: 0
+      value: 29.17
       objectReference: {fileID: 0}
     - target: {fileID: 5522561931223764803, guid: 73d141cdccda33440a466d345a165fd6, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 6542680902669292043, guid: 73d141cdccda33440a466d345a165fd6, type: 3}
+      propertyPath: instanceId
+      value: ce6cf8de-272b-48a4-ba2c-c89e32b7b74d
+      objectReference: {fileID: 0}
+    - target: {fileID: 6715694917264570129, guid: 73d141cdccda33440a466d345a165fd6, type: 3}
+      propertyPath: instanceId
+      value: b7c9cb32-d58a-4945-8a77-f621565ef5da
+      objectReference: {fileID: 0}
+    - target: {fileID: 7092181946237810037, guid: 73d141cdccda33440a466d345a165fd6, type: 3}
+      propertyPath: instanceId
+      value: 0220f152-2059-44b9-9331-3d13c26dd78b
+      objectReference: {fileID: 0}
+    - target: {fileID: 7851693254590878054, guid: 73d141cdccda33440a466d345a165fd6, type: 3}
+      propertyPath: instanceId
+      value: ddbce783-8306-460d-a324-985a898b4581
+      objectReference: {fileID: 0}
     - target: {fileID: 8106136145457280109, guid: 73d141cdccda33440a466d345a165fd6, type: 3}
       propertyPath: m_Name
       value: Puzzle1 Pieces
+      objectReference: {fileID: 0}
+    - target: {fileID: 8465230965432016563, guid: 73d141cdccda33440a466d345a165fd6, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8465230965432016563, guid: 73d141cdccda33440a466d345a165fd6, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -0.4
+      objectReference: {fileID: 0}
+    - target: {fileID: 8791843674371463749, guid: 73d141cdccda33440a466d345a165fd6, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0.25
+      objectReference: {fileID: 0}
+    - target: {fileID: 8791843674371463749, guid: 73d141cdccda33440a466d345a165fd6, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -0.4
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []

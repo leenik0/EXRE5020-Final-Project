@@ -450,6 +450,90 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &251505144 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 5260004377132710747, guid: 260b4b557786a54438e62642524accfa, type: 3}
+  m_PrefabInstance: {fileID: 1708750989}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &251505154
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 251505144}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1464721f2283eb14e94a33e812b47be4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Oculus.Interaction::Oculus.Interaction.InteractableUnityEventWrapper
+  _interactableView: {fileID: 0}
+  _whenHover:
+    m_PersistentCalls:
+      m_Calls: []
+  _whenUnhover:
+    m_PersistentCalls:
+      m_Calls: []
+  _whenSelect:
+    m_PersistentCalls:
+      m_Calls: []
+  _whenUnselect:
+    m_PersistentCalls:
+      m_Calls: []
+  _whenInteractorViewAdded:
+    m_PersistentCalls:
+      m_Calls: []
+  _whenInteractorViewRemoved:
+    m_PersistentCalls:
+      m_Calls: []
+  _whenSelectingInteractorViewAdded:
+    m_PersistentCalls:
+      m_Calls: []
+  _whenSelectingInteractorViewRemoved:
+    m_PersistentCalls:
+      m_Calls: []
+--- !u!1 &280631438 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 6590019458696676371, guid: 260b4b557786a54438e62642524accfa, type: 3}
+  m_PrefabInstance: {fileID: 1708750989}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &280631448
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 280631438}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1464721f2283eb14e94a33e812b47be4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Oculus.Interaction::Oculus.Interaction.InteractableUnityEventWrapper
+  _interactableView: {fileID: 0}
+  _whenHover:
+    m_PersistentCalls:
+      m_Calls: []
+  _whenUnhover:
+    m_PersistentCalls:
+      m_Calls: []
+  _whenSelect:
+    m_PersistentCalls:
+      m_Calls: []
+  _whenUnselect:
+    m_PersistentCalls:
+      m_Calls: []
+  _whenInteractorViewAdded:
+    m_PersistentCalls:
+      m_Calls: []
+  _whenInteractorViewRemoved:
+    m_PersistentCalls:
+      m_Calls: []
+  _whenSelectingInteractorViewAdded:
+    m_PersistentCalls:
+      m_Calls: []
+  _whenSelectingInteractorViewRemoved:
+    m_PersistentCalls:
+      m_Calls: []
 --- !u!1 &308341892
 GameObject:
   m_ObjectHideFlags: 0
@@ -671,6 +755,48 @@ Transform:
   m_Children: []
   m_Father: {fileID: 794631453}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &397410050 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 4402597318480737512, guid: 260b4b557786a54438e62642524accfa, type: 3}
+  m_PrefabInstance: {fileID: 1708750989}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &397410060
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 397410050}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1464721f2283eb14e94a33e812b47be4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Oculus.Interaction::Oculus.Interaction.InteractableUnityEventWrapper
+  _interactableView: {fileID: 0}
+  _whenHover:
+    m_PersistentCalls:
+      m_Calls: []
+  _whenUnhover:
+    m_PersistentCalls:
+      m_Calls: []
+  _whenSelect:
+    m_PersistentCalls:
+      m_Calls: []
+  _whenUnselect:
+    m_PersistentCalls:
+      m_Calls: []
+  _whenInteractorViewAdded:
+    m_PersistentCalls:
+      m_Calls: []
+  _whenInteractorViewRemoved:
+    m_PersistentCalls:
+      m_Calls: []
+  _whenSelectingInteractorViewAdded:
+    m_PersistentCalls:
+      m_Calls: []
+  _whenSelectingInteractorViewRemoved:
+    m_PersistentCalls:
+      m_Calls: []
 --- !u!1 &470627758
 GameObject:
   m_ObjectHideFlags: 0
@@ -1368,6 +1494,48 @@ Transform:
   - {fileID: 792207495}
   m_Father: {fileID: 161283688}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &1265255465 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 7321972074479442139, guid: 260b4b557786a54438e62642524accfa, type: 3}
+  m_PrefabInstance: {fileID: 1708750989}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &1265255475
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1265255465}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1464721f2283eb14e94a33e812b47be4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Oculus.Interaction::Oculus.Interaction.InteractableUnityEventWrapper
+  _interactableView: {fileID: 0}
+  _whenHover:
+    m_PersistentCalls:
+      m_Calls: []
+  _whenUnhover:
+    m_PersistentCalls:
+      m_Calls: []
+  _whenSelect:
+    m_PersistentCalls:
+      m_Calls: []
+  _whenUnselect:
+    m_PersistentCalls:
+      m_Calls: []
+  _whenInteractorViewAdded:
+    m_PersistentCalls:
+      m_Calls: []
+  _whenInteractorViewRemoved:
+    m_PersistentCalls:
+      m_Calls: []
+  _whenSelectingInteractorViewAdded:
+    m_PersistentCalls:
+      m_Calls: []
+  _whenSelectingInteractorViewRemoved:
+    m_PersistentCalls:
+      m_Calls: []
 --- !u!1001 &1438620655
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -1476,6 +1644,123 @@ MonoBehaviour:
   installationRoutineCheckpoint:
     _installationRoutineId: 2063f481-1b63-4eda-9ee8-a00df98536bc
     _installationVariants: []
+--- !u!1 &1460808125 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 6289387892900581209, guid: 260b4b557786a54438e62642524accfa, type: 3}
+  m_PrefabInstance: {fileID: 1708750989}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &1460808135
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1460808125}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1464721f2283eb14e94a33e812b47be4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Oculus.Interaction::Oculus.Interaction.InteractableUnityEventWrapper
+  _interactableView: {fileID: 0}
+  _whenHover:
+    m_PersistentCalls:
+      m_Calls: []
+  _whenUnhover:
+    m_PersistentCalls:
+      m_Calls: []
+  _whenSelect:
+    m_PersistentCalls:
+      m_Calls: []
+  _whenUnselect:
+    m_PersistentCalls:
+      m_Calls: []
+  _whenInteractorViewAdded:
+    m_PersistentCalls:
+      m_Calls: []
+  _whenInteractorViewRemoved:
+    m_PersistentCalls:
+      m_Calls: []
+  _whenSelectingInteractorViewAdded:
+    m_PersistentCalls:
+      m_Calls: []
+  _whenSelectingInteractorViewRemoved:
+    m_PersistentCalls:
+      m_Calls: []
+--- !u!1001 &1708750989
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 2999445646774287700, guid: 260b4b557786a54438e62642524accfa, type: 3}
+      propertyPath: m_Name
+      value: CrackOpenPrototype
+      objectReference: {fileID: 0}
+    - target: {fileID: 3537950918014040202, guid: 260b4b557786a54438e62642524accfa, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -0.8774
+      objectReference: {fileID: 0}
+    - target: {fileID: 3537950918014040202, guid: 260b4b557786a54438e62642524accfa, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 5.035
+      objectReference: {fileID: 0}
+    - target: {fileID: 3537950918014040202, guid: 260b4b557786a54438e62642524accfa, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -2.741
+      objectReference: {fileID: 0}
+    - target: {fileID: 3537950918014040202, guid: 260b4b557786a54438e62642524accfa, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3537950918014040202, guid: 260b4b557786a54438e62642524accfa, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3537950918014040202, guid: 260b4b557786a54438e62642524accfa, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3537950918014040202, guid: 260b4b557786a54438e62642524accfa, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3537950918014040202, guid: 260b4b557786a54438e62642524accfa, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3537950918014040202, guid: 260b4b557786a54438e62642524accfa, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3537950918014040202, guid: 260b4b557786a54438e62642524accfa, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 6590019458696676371, guid: 260b4b557786a54438e62642524accfa, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 280631448}
+    - targetCorrespondingSourceObject: {fileID: 4402597318480737512, guid: 260b4b557786a54438e62642524accfa, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 397410060}
+    - targetCorrespondingSourceObject: {fileID: 5260004377132710747, guid: 260b4b557786a54438e62642524accfa, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 251505154}
+    - targetCorrespondingSourceObject: {fileID: 6289387892900581209, guid: 260b4b557786a54438e62642524accfa, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1460808135}
+    - targetCorrespondingSourceObject: {fileID: 6777813215157253769, guid: 260b4b557786a54438e62642524accfa, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 2007898024}
+    - targetCorrespondingSourceObject: {fileID: 7321972074479442139, guid: 260b4b557786a54438e62642524accfa, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1265255475}
+  m_SourcePrefab: {fileID: 100100000, guid: 260b4b557786a54438e62642524accfa, type: 3}
 --- !u!1 &1714624779
 GameObject:
   m_ObjectHideFlags: 0
@@ -1811,6 +2096,48 @@ MonoBehaviour:
     m_VarianceClampScale: 0.9
     m_ContrastAdaptiveSharpening: 0
   m_Version: 2
+--- !u!1 &2007898014 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 6777813215157253769, guid: 260b4b557786a54438e62642524accfa, type: 3}
+  m_PrefabInstance: {fileID: 1708750989}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &2007898024
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2007898014}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1464721f2283eb14e94a33e812b47be4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Oculus.Interaction::Oculus.Interaction.InteractableUnityEventWrapper
+  _interactableView: {fileID: 0}
+  _whenHover:
+    m_PersistentCalls:
+      m_Calls: []
+  _whenUnhover:
+    m_PersistentCalls:
+      m_Calls: []
+  _whenSelect:
+    m_PersistentCalls:
+      m_Calls: []
+  _whenUnselect:
+    m_PersistentCalls:
+      m_Calls: []
+  _whenInteractorViewAdded:
+    m_PersistentCalls:
+      m_Calls: []
+  _whenInteractorViewRemoved:
+    m_PersistentCalls:
+      m_Calls: []
+  _whenSelectingInteractorViewAdded:
+    m_PersistentCalls:
+      m_Calls: []
+  _whenSelectingInteractorViewRemoved:
+    m_PersistentCalls:
+      m_Calls: []
 --- !u!1 &2112314363
 GameObject:
   m_ObjectHideFlags: 0
@@ -1844,63 +2171,6 @@ Transform:
   - {fileID: 1714624780}
   m_Father: {fileID: 794631453}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!1001 &3243408003648145195
-PrefabInstance:
-  m_ObjectHideFlags: 0
-  serializedVersion: 2
-  m_Modification:
-    serializedVersion: 3
-    m_TransformParent: {fileID: 0}
-    m_Modifications:
-    - target: {fileID: 2999445646774287700, guid: 260b4b557786a54438e62642524accfa, type: 3}
-      propertyPath: m_Name
-      value: CrackOpenPrototype
-      objectReference: {fileID: 0}
-    - target: {fileID: 3537950918014040202, guid: 260b4b557786a54438e62642524accfa, type: 3}
-      propertyPath: m_LocalPosition.x
-      value: -0.8774
-      objectReference: {fileID: 0}
-    - target: {fileID: 3537950918014040202, guid: 260b4b557786a54438e62642524accfa, type: 3}
-      propertyPath: m_LocalPosition.y
-      value: 5.035
-      objectReference: {fileID: 0}
-    - target: {fileID: 3537950918014040202, guid: 260b4b557786a54438e62642524accfa, type: 3}
-      propertyPath: m_LocalPosition.z
-      value: -2.741
-      objectReference: {fileID: 0}
-    - target: {fileID: 3537950918014040202, guid: 260b4b557786a54438e62642524accfa, type: 3}
-      propertyPath: m_LocalRotation.w
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 3537950918014040202, guid: 260b4b557786a54438e62642524accfa, type: 3}
-      propertyPath: m_LocalRotation.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 3537950918014040202, guid: 260b4b557786a54438e62642524accfa, type: 3}
-      propertyPath: m_LocalRotation.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 3537950918014040202, guid: 260b4b557786a54438e62642524accfa, type: 3}
-      propertyPath: m_LocalRotation.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 3537950918014040202, guid: 260b4b557786a54438e62642524accfa, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 3537950918014040202, guid: 260b4b557786a54438e62642524accfa, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 3537950918014040202, guid: 260b4b557786a54438e62642524accfa, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.z
-      value: 0
-      objectReference: {fileID: 0}
-    m_RemovedComponents: []
-    m_RemovedGameObjects: []
-    m_AddedGameObjects: []
-    m_AddedComponents: []
-  m_SourcePrefab: {fileID: 100100000, guid: 260b4b557786a54438e62642524accfa, type: 3}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
@@ -1909,6 +2179,6 @@ SceneRoots:
   - {fileID: 153336624}
   - {fileID: 923520594}
   - {fileID: 1845105656}
-  - {fileID: 3243408003648145195}
   - {fileID: 195867668}
   - {fileID: 245306444}
+  - {fileID: 1708750989}
