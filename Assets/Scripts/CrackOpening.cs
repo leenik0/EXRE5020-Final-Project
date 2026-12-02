@@ -11,20 +11,31 @@ public class CrackOpening : MonoBehaviour
     [SerializeField] private float maxTravelDistance = 0.3f;
     [SerializeField] private float openThreshold = 0.9f;
 
+    [SerializeField] private Transform voidSurface;
+
     private float leftStartX;
     private float rightStartX;
     private bool isOpen = false;
+    private float initialSeparation;
+    private MeshRenderer voidRenderer;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
         leftStartX = leftEdge.localPosition.x;
         rightStartX = rightEdge.localPosition.x;
+        initialSeparation = Mathf.Abs(rightStartX - leftStartX);
+        voidRenderer = voidSurface.GetComponent<MeshRenderer>();
+
+        UpdateVoidSurface();
     }
 
     // Update is called once per frame
     void Update()
     {
+        UpdateVoidSurface();
+
+        
         if (isOpen)
             return;
 
@@ -40,6 +51,29 @@ public class CrackOpening : MonoBehaviour
             LockCrackOpen();
             // Optionally, you can add any additional logic here when the crack is fully open
         }
+    }
+
+    private void UpdateVoidSurface()
+    {
+        // Calculates the current gap between the edges
+        float currentSeparation = rightEdge.localPosition.x - leftEdge.localPosition.x;
+
+        // Calculates how much the gap has expanded
+        float openingWidth = Mathf.Max(0f, currentSeparation - initialSeparation);
+
+        // Expands the void horizontally 
+        Vector3 scale = voidSurface.localScale;
+        scale.x = Mathf.Max(openingWidth, 0.001f); // Ensure the scale doesn't go to zero
+        voidSurface.localScale = scale;
+
+        // keeps the portal in between the two edges
+        Vector3 position = voidSurface.localPosition;
+        position.x = (leftEdge.localPosition.x + rightEdge.localPosition.x) / 2f;
+
+        voidSurface.localPosition = position;
+
+        // Hide the portal when closed
+        voidRenderer.enabled = openingWidth > 0.005f; 
     }
 
     private void LockCrackOpen()
