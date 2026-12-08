@@ -19,6 +19,8 @@ public class CrackOpening : MonoBehaviour
     [SerializeField] private float closingDelay = 0.75f;
     [SerializeField] private float closingDuration = 1.5f;
 
+    [SerializeField] private MeshRenderer rimRenderer;
+
     private float leftStartX;
     private float rightStartX;
     private bool isOpen = false;
@@ -34,6 +36,7 @@ public class CrackOpening : MonoBehaviour
         rightStartX = rightEdge.localPosition.x;
         initialSeparation = Mathf.Abs(rightStartX - leftStartX);
         voidRenderer = voidSurface.GetComponent<MeshRenderer>();
+        rimRenderer.enabled = voidRenderer.enabled;
 
         UpdateVoidSurface();
         puzzleAnchor.SetActive(false);
@@ -84,6 +87,7 @@ public class CrackOpening : MonoBehaviour
 
         // Hide the portal when closed
         voidRenderer.enabled = openingWidth > 0.005f; 
+        rimRenderer.enabled = voidRenderer.enabled;
     }
 
     private void LockCrackOpen()
