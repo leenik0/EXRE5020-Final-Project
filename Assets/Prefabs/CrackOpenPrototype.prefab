@@ -211,6 +211,7 @@ GameObject:
   - component: {fileID: 7976339557538383459}
   - component: {fileID: 8037426273664326875}
   - component: {fileID: 2798718549795740560}
+  - component: {fileID: 2675506377389191430}
   m_Layer: 0
   m_Name: '[BuildingBlock] HandGrabInstallationRoutine_L'
   m_TagString: Untagged
@@ -246,7 +247,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Meta.XR.BuildingBlocks::Meta.XR.BuildingBlocks.BuildingBlock
   blockId: f8766c17-aaf8-4b55-9431-de8deea83842
-  instanceId: 5943cd05-5cdb-44a9-a896-0f251eff1c23
+  instanceId: bc519fd1-8699-4b5a-82df-7bc2688b4028
   version: 1
   installationRoutineCheckpoint:
     _installationRoutineId: f8338144-8280-4ff6-9455-ae2bb9c20fe8
@@ -327,6 +328,67 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 953054d108799b942815afb3405983ff, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Oculus.Interaction::Oculus.Interaction.MoveFromTargetProvider
+--- !u!114 &2675506377389191430
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1800577379537880221}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1464721f2283eb14e94a33e812b47be4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Oculus.Interaction::Oculus.Interaction.InteractableUnityEventWrapper
+  _interactableView: {fileID: 7976339557538383459}
+  _whenHover:
+    m_PersistentCalls:
+      m_Calls: []
+  _whenUnhover:
+    m_PersistentCalls:
+      m_Calls: []
+  _whenSelect:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 8576205396997459297}
+        m_TargetAssemblyTypeName: CrackFacePlayer, Assembly-CSharp
+        m_MethodName: SetLeftHeld
+        m_Mode: 6
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 1
+        m_CallState: 2
+  _whenUnselect:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 8576205396997459297}
+        m_TargetAssemblyTypeName: CrackFacePlayer, Assembly-CSharp
+        m_MethodName: SetLeftHeld
+        m_Mode: 6
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+  _whenInteractorViewAdded:
+    m_PersistentCalls:
+      m_Calls: []
+  _whenInteractorViewRemoved:
+    m_PersistentCalls:
+      m_Calls: []
+  _whenSelectingInteractorViewAdded:
+    m_PersistentCalls:
+      m_Calls: []
+  _whenSelectingInteractorViewRemoved:
+    m_PersistentCalls:
+      m_Calls: []
 --- !u!1 &2648294806499398027
 GameObject:
   m_ObjectHideFlags: 0
@@ -653,6 +715,7 @@ GameObject:
   - component: {fileID: 2806744267694116264}
   - component: {fileID: 4373404549837407155}
   - component: {fileID: 8544347612390389077}
+  - component: {fileID: 8748562510736936399}
   m_Layer: 0
   m_Name: '[BuildingBlock] HandGrabInstallationRoutine_R'
   m_TagString: Untagged
@@ -688,7 +751,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Meta.XR.BuildingBlocks::Meta.XR.BuildingBlocks.BuildingBlock
   blockId: f8766c17-aaf8-4b55-9431-de8deea83842
-  instanceId: 794e1b3a-3cd9-42fd-a0df-ab267afbc648
+  instanceId: f780aa09-d3f3-45be-a232-85ac04545737
   version: 1
   installationRoutineCheckpoint:
     _installationRoutineId: f8338144-8280-4ff6-9455-ae2bb9c20fe8
@@ -757,6 +820,67 @@ MonoBehaviour:
   _useClosestPointAsGrabSource: 0
   _releaseDistance: 0
   _resetGrabOnGrabsUpdated: 1
+--- !u!114 &8748562510736936399
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3360179579646108945}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1464721f2283eb14e94a33e812b47be4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Oculus.Interaction::Oculus.Interaction.InteractableUnityEventWrapper
+  _interactableView: {fileID: 4373404549837407155}
+  _whenHover:
+    m_PersistentCalls:
+      m_Calls: []
+  _whenUnhover:
+    m_PersistentCalls:
+      m_Calls: []
+  _whenSelect:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 8576205396997459297}
+        m_TargetAssemblyTypeName: CrackFacePlayer, Assembly-CSharp
+        m_MethodName: SetRightHeld
+        m_Mode: 6
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 1
+        m_CallState: 2
+  _whenUnselect:
+    m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 8576205396997459297}
+        m_TargetAssemblyTypeName: CrackFacePlayer, Assembly-CSharp
+        m_MethodName: SetRightHeld
+        m_Mode: 6
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+  _whenInteractorViewAdded:
+    m_PersistentCalls:
+      m_Calls: []
+  _whenInteractorViewRemoved:
+    m_PersistentCalls:
+      m_Calls: []
+  _whenSelectingInteractorViewAdded:
+    m_PersistentCalls:
+      m_Calls: []
+  _whenSelectingInteractorViewRemoved:
+    m_PersistentCalls:
+      m_Calls: []
 --- !u!1 &3707101476485183656
 GameObject:
   m_ObjectHideFlags: 0
@@ -855,7 +979,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 3707101476485183656}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 8233d90336aea43098adf6dbabd606a2, type: 3}
   m_Name: 
@@ -4151,11 +4275,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1565758457365371578, guid: b3d7b3c0cc413a4409035e93468d3571, type: 3}
       propertyPath: instanceId
-      value: d000c2ce-773a-4ce7-9842-5a65903fa72a
+      value: 6efb0bb7-9b2c-47ae-b640-61dd6fabe171
       objectReference: {fileID: 0}
     - target: {fileID: 2184755215409928469, guid: b3d7b3c0cc413a4409035e93468d3571, type: 3}
       propertyPath: instanceId
-      value: 4bd855b9-1ee7-42de-937d-24da6146c37b
+      value: f6ac0741-a7dc-4c57-8bfd-25071c5aff66
       objectReference: {fileID: 0}
     - target: {fileID: 2214519783125386176, guid: b3d7b3c0cc413a4409035e93468d3571, type: 3}
       propertyPath: _interactorFilters.Array.size
@@ -4403,7 +4527,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4490836577545092019, guid: b3d7b3c0cc413a4409035e93468d3571, type: 3}
       propertyPath: instanceId
-      value: d3f29e27-7bb4-4570-b331-f2e23892cf01
+      value: 435e95e0-b6b4-4090-94a6-b2e3da955902
       objectReference: {fileID: 0}
     - target: {fileID: 4659394327879611534, guid: b3d7b3c0cc413a4409035e93468d3571, type: 3}
       propertyPath: _interactorFilters.Array.size
@@ -4415,7 +4539,7 @@ PrefabInstance:
       objectReference: {fileID: 5504150975839370863}
     - target: {fileID: 4738556991356453310, guid: b3d7b3c0cc413a4409035e93468d3571, type: 3}
       propertyPath: instanceId
-      value: 88b6d7b0-de6d-4d9c-baa0-5aefed91beb7
+      value: e8e8fac4-3874-4cbc-9e05-5041e14969ff
       objectReference: {fileID: 0}
     - target: {fileID: 4859623702220459347, guid: b3d7b3c0cc413a4409035e93468d3571, type: 3}
       propertyPath: _interactorFilters.Array.size
@@ -4491,7 +4615,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5717338380115109293, guid: b3d7b3c0cc413a4409035e93468d3571, type: 3}
       propertyPath: instanceId
-      value: 2d08cca8-0b33-41a6-aa9b-c26971f3e6bb
+      value: a4e23047-3459-4169-a39d-42e68361e6f2
       objectReference: {fileID: 0}
     - target: {fileID: 6543873166798747775, guid: b3d7b3c0cc413a4409035e93468d3571, type: 3}
       propertyPath: m_Enabled
@@ -4575,7 +4699,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7557219102181686340, guid: b3d7b3c0cc413a4409035e93468d3571, type: 3}
       propertyPath: instanceId
-      value: 4c7735f6-93f0-4b4d-9a46-84cee95c2e68
+      value: d91e9999-38cb-43ad-a858-2ff79fd9254b
       objectReference: {fileID: 0}
     - target: {fileID: 7827275851563618244, guid: b3d7b3c0cc413a4409035e93468d3571, type: 3}
       propertyPath: _whenSelect.m_PersistentCalls.m_Calls.Array.size
@@ -4651,7 +4775,7 @@ PrefabInstance:
       objectReference: {fileID: 5585535840693031485}
     - target: {fileID: 8072312977706313673, guid: b3d7b3c0cc413a4409035e93468d3571, type: 3}
       propertyPath: instanceId
-      value: 07e596f0-e4bb-4b45-8a47-0faacdc6152d
+      value: 949d5e89-f060-4170-b48f-de38f2bdfe91
       objectReference: {fileID: 0}
     - target: {fileID: 8132644024147389774, guid: b3d7b3c0cc413a4409035e93468d3571, type: 3}
       propertyPath: m_Enabled
@@ -4727,7 +4851,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8644704073994683091, guid: b3d7b3c0cc413a4409035e93468d3571, type: 3}
       propertyPath: instanceId
-      value: 733b7a47-b933-4d5c-90a8-d5021a9988c8
+      value: 6f41bcc3-715e-4ac7-a9b2-02925695d2d8
       objectReference: {fileID: 0}
     - target: {fileID: 8908468566831354665, guid: b3d7b3c0cc413a4409035e93468d3571, type: 3}
       propertyPath: _whenSelect.m_PersistentCalls.m_Calls.Array.size
