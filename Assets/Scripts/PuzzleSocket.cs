@@ -11,6 +11,7 @@ public class PuzzleSocket : MonoBehaviour
 
     public void OnPieceSnapped()
     {
+        Debug.Log("puzzle snapped!");
         if (snapInteractable == null) return;
 
         foreach (IInteractorView interactorView in snapInteractable.SelectingInteractorViews)
