@@ -1,18 +1,26 @@
 using Oculus.Interaction;
 using UnityEngine;
 
+[RequireComponent(typeof(AudioSource))]
 public class PuzzleSocket : MonoBehaviour
 {
     [SerializeField] private SnapInteractable snapInteractable;
     [SerializeField] private string requiredTag;
     [SerializeField] private PuzzleBehavior puzzleManager;
+    private AudioSource audioSource;
 
     private bool hasCorrectPiece = false;
+
+    private void Start()
+    {
+        audioSource = GetComponent<AudioSource>();
+    }
 
     public void OnPieceSnapped()
     {
         Debug.Log("puzzle snapped!");
         if (snapInteractable == null) return;
+        audioSource.Play();
 
         foreach (IInteractorView interactorView in snapInteractable.SelectingInteractorViews)
         {
