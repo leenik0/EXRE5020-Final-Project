@@ -16,11 +16,17 @@ public class CrackOpening : MonoBehaviour
     [SerializeField] private Transform voidSurface;
 
     [SerializeField] private GameObject puzzleAnchor;
+    [SerializeField] private HelperRobotMovement helperRobot;
+    [SerializeField] private Transform helperAssistAnchor;
+    [SerializeField] private HelperPuzzleDisplay helperPuzzleDisplay;
+    [SerializeField] private GameObject puzzlePiecesPrefab;
 
     [SerializeField] private float closingDelay = 0.75f;
     [SerializeField] private float closingDuration = 1.5f;
 
     [SerializeField] private MeshRenderer rimRenderer;
+
+    
 
     [Header("Audio")]
 
@@ -78,8 +84,12 @@ public class CrackOpening : MonoBehaviour
         {
             isOpen = true;
             LockCrackOpen();
+
             puzzleAnchor.SetActive(true);
-            // Optionally, you can add any additional logic here when the crack is fully open
+
+            helperRobot?.EnterAssistanceMode(helperAssistAnchor);
+
+            helperPuzzleDisplay?.ShowPieces(puzzlePiecesPrefab);
         }
     }
 
@@ -153,8 +163,10 @@ public class CrackOpening : MonoBehaviour
         if (!canReopen)
             yield return new WaitForSeconds(closingDelay);
         audioSource.Stop();
-
+        
+        helperPuzzleDisplay?.ClearPieces();
         puzzleAnchor.SetActive(false);
+        helperRobot?.ExitAssistanceMode();
 
         Vector3 leftFrom = leftEdge.localPosition;
         Vector3 rightFrom = rightEdge.localPosition;

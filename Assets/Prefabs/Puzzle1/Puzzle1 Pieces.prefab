@@ -16,6 +16,7 @@ GameObject:
   - component: {fileID: 5855527404198106722}
   - component: {fileID: 3736569363635010234}
   - component: {fileID: 3999491606856234233}
+  - component: {fileID: 6419500718456370444}
   m_Layer: 0
   m_Name: Piece_T4
   m_TagString: Untagged
@@ -205,6 +206,19 @@ MonoBehaviour:
   m_EditorClassIdentifier: Oculus.Interaction::Oculus.Interaction.TagSet
   _tags:
   - T4
+--- !u!114 &6419500718456370444
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 235764099491501383}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d0bad12db037daf42838417cb601ae84, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PuzzleTag
+  puzzleTag: T4
 --- !u!1 &953646455241279303
 GameObject:
   m_ObjectHideFlags: 0
@@ -221,6 +235,7 @@ GameObject:
   - component: {fileID: 6960884827592181792}
   - component: {fileID: 325646565770749037}
   - component: {fileID: 3675824768026321326}
+  - component: {fileID: 9136078194352741348}
   m_Layer: 0
   m_Name: Piece_R2
   m_TagString: Untagged
@@ -410,6 +425,19 @@ MonoBehaviour:
   m_EditorClassIdentifier: Oculus.Interaction::Oculus.Interaction.TagSet
   _tags:
   - R2
+--- !u!114 &9136078194352741348
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 953646455241279303}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d0bad12db037daf42838417cb601ae84, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PuzzleTag
+  puzzleTag: R2
 --- !u!1 &973418322836819675
 GameObject:
   m_ObjectHideFlags: 0
@@ -542,6 +570,7 @@ GameObject:
   - component: {fileID: 2454954378930699141}
   - component: {fileID: 6967927685699498694}
   - component: {fileID: 5910900645482827015}
+  - component: {fileID: 841182859489363189}
   m_Layer: 0
   m_Name: Piece_T3
   m_TagString: Untagged
@@ -731,6 +760,19 @@ MonoBehaviour:
   m_EditorClassIdentifier: Oculus.Interaction::Oculus.Interaction.TagSet
   _tags:
   - T3
+--- !u!114 &841182859489363189
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1093336139955176797}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d0bad12db037daf42838417cb601ae84, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PuzzleTag
+  puzzleTag: T3
 --- !u!1 &1225867854768701968
 GameObject:
   m_ObjectHideFlags: 0
@@ -979,6 +1021,7 @@ GameObject:
   - component: {fileID: 2652840823743804568}
   - component: {fileID: 8264597278614358878}
   - component: {fileID: 5282488398634276144}
+  - component: {fileID: 5036573660128647593}
   m_Layer: 0
   m_Name: Piece_R1
   m_TagString: Untagged
@@ -1168,6 +1211,19 @@ MonoBehaviour:
   m_EditorClassIdentifier: Oculus.Interaction::Oculus.Interaction.TagSet
   _tags:
   - R1
+--- !u!114 &5036573660128647593
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1529677699232275047}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d0bad12db037daf42838417cb601ae84, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PuzzleTag
+  puzzleTag: R1
 --- !u!1 &1618915915608017357
 GameObject:
   m_ObjectHideFlags: 0
@@ -1184,6 +1240,7 @@ GameObject:
   - component: {fileID: 2995147310868056374}
   - component: {fileID: 8674753327938052616}
   - component: {fileID: 5757883659320583196}
+  - component: {fileID: 9082369222847909821}
   m_Layer: 0
   m_Name: Piece_L1
   m_TagString: Untagged
@@ -1373,6 +1430,19 @@ MonoBehaviour:
   m_EditorClassIdentifier: Oculus.Interaction::Oculus.Interaction.TagSet
   _tags:
   - L1
+--- !u!114 &9082369222847909821
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1618915915608017357}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d0bad12db037daf42838417cb601ae84, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PuzzleTag
+  puzzleTag: L1
 --- !u!1 &2182446946116455422
 GameObject:
   m_ObjectHideFlags: 0
@@ -1621,6 +1691,7 @@ GameObject:
   - component: {fileID: 1156895121675135764}
   - component: {fileID: 3805334103115436468}
   - component: {fileID: 7737506276390551045}
+  - component: {fileID: 6198700051842035030}
   m_Layer: 0
   m_Name: Piece_L2
   m_TagString: Untagged
@@ -1810,6 +1881,19 @@ MonoBehaviour:
   m_EditorClassIdentifier: Oculus.Interaction::Oculus.Interaction.TagSet
   _tags:
   - L2
+--- !u!114 &6198700051842035030
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3179286383571408574}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d0bad12db037daf42838417cb601ae84, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PuzzleTag
+  puzzleTag: L2
 --- !u!1 &6126329949468220932
 GameObject:
   m_ObjectHideFlags: 0
@@ -1942,6 +2026,7 @@ GameObject:
   - component: {fileID: 1300383127709022856}
   - component: {fileID: 9024446614316501136}
   - component: {fileID: 1843563215314803450}
+  - component: {fileID: 2238924259571028058}
   m_Layer: 0
   m_Name: Piece_T1
   m_TagString: Untagged
@@ -2131,6 +2216,19 @@ MonoBehaviour:
   m_EditorClassIdentifier: Oculus.Interaction::Oculus.Interaction.TagSet
   _tags:
   - T1
+--- !u!114 &2238924259571028058
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6132894538868592775}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d0bad12db037daf42838417cb601ae84, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PuzzleTag
+  puzzleTag: T1
 --- !u!1 &6860002880630773194
 GameObject:
   m_ObjectHideFlags: 0
@@ -2302,6 +2400,7 @@ GameObject:
   - component: {fileID: 3351661484792966378}
   - component: {fileID: 3374164024074582005}
   - component: {fileID: 3538361100097021017}
+  - component: {fileID: 4805354913624045084}
   m_Layer: 0
   m_Name: Piece_T2
   m_TagString: Untagged
@@ -2491,6 +2590,19 @@ MonoBehaviour:
   m_EditorClassIdentifier: Oculus.Interaction::Oculus.Interaction.TagSet
   _tags:
   - T2
+--- !u!114 &4805354913624045084
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8111153494043944258}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d0bad12db037daf42838417cb601ae84, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PuzzleTag
+  puzzleTag: T2
 --- !u!1 &8672987115853107663
 GameObject:
   m_ObjectHideFlags: 0
