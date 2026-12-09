@@ -3851,7 +3851,7 @@ Transform:
   m_GameObject: {fileID: 276975285}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalPosition: {x: -0.8085, y: 6.292, z: -2.1375}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -4313,6 +4313,11 @@ MonoBehaviour:
   m_ShadowLayerMask: 1
   m_RenderingLayers: 1
   m_ShadowRenderingLayers: 1
+--- !u!4 &581085689 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 5035481503876344475, guid: 260b4b557786a54438e62642524accfa, type: 3}
+  m_PrefabInstance: {fileID: 1708750989}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &792207494
 GameObject:
   m_ObjectHideFlags: 0
@@ -5176,6 +5181,11 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1447896420}
   m_CullTransparentMesh: 1
+--- !u!33 &1581198509 stripped
+MeshFilter:
+  m_CorrespondingSourceObject: {fileID: 1482220657050816702, guid: 260b4b557786a54438e62642524accfa, type: 3}
+  m_PrefabInstance: {fileID: 1708750989}
+  m_PrefabAsset: {fileID: 0}
 --- !u!43 &1643276968
 Mesh:
   m_ObjectHideFlags: 0
@@ -5362,6 +5372,18 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 1083044039433684494, guid: 260b4b557786a54438e62642524accfa, type: 3}
+      propertyPath: playerHead
+      value: 
+      objectReference: {fileID: 920671547}
+    - target: {fileID: 1083044039433684494, guid: 260b4b557786a54438e62642524accfa, type: 3}
+      propertyPath: portalCenter
+      value: 
+      objectReference: {fileID: 581085689}
+    - target: {fileID: 1083044039433684494, guid: 260b4b557786a54438e62642524accfa, type: 3}
+      propertyPath: portalSurface
+      value: 
+      objectReference: {fileID: 1581198509}
     - target: {fileID: 2999445646774287700, guid: 260b4b557786a54438e62642524accfa, type: 3}
       propertyPath: m_Name
       value: CrackOpenPrototype
@@ -5419,9 +5441,17 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 2079073542}
     - target: {fileID: 8576205396997459297, guid: 260b4b557786a54438e62642524accfa, type: 3}
+      propertyPath: m_Enabled
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8576205396997459297, guid: 260b4b557786a54438e62642524accfa, type: 3}
       propertyPath: playerHead
       value: 
       objectReference: {fileID: 920671547}
+    - target: {fileID: 8576205396997459297, guid: 260b4b557786a54438e62642524accfa, type: 3}
+      propertyPath: flipDirection
+      value: 1
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []

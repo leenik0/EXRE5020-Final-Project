@@ -338,7 +338,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Meta.XR.BuildingBlocks::Meta.XR.BuildingBlocks.BuildingBlock
   blockId: f8766c17-aaf8-4b55-9431-de8deea83842
-  instanceId: 0b413a83-6e34-4348-b068-a1b66636dba9
+  instanceId: 0b652e4d-97c8-40ed-84ee-4e2a663470c3
   version: 1
   installationRoutineCheckpoint:
     _installationRoutineId: f8338144-8280-4ff6-9455-ae2bb9c20fe8
@@ -642,6 +642,7 @@ GameObject:
   - component: {fileID: 8576205396997459297}
   - component: {fileID: 3532208750152196890}
   - component: {fileID: 1125102916942880801}
+  - component: {fileID: 1083044039433684494}
   m_Layer: 0
   m_Name: CrackOpenPrototype
   m_TagString: Untagged
@@ -690,7 +691,7 @@ MonoBehaviour:
   voidSurface: {fileID: 8227805703351425390}
   puzzleAnchor: {fileID: 6518098391508462903}
   closingDelay: 0.75
-  closingDuration: 1.5
+  closingDuration: 0.75
   rimRenderer: {fileID: 2665853334102679317}
   audioClip: {fileID: 0}
 --- !u!114 &8576205396997459297
@@ -700,7 +701,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2999445646774287700}
-  m_Enabled: 0
+  m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 781c89e17d60baf4ea9425d11d70ed28, type: 3}
   m_Name: 
@@ -708,6 +709,8 @@ MonoBehaviour:
   playerHead: {fileID: 0}
   portalCenter: {fileID: 5035481503876344475}
   flipDirection: 0
+  rotationDeadZone: 20
+  rotationSpeed: 45
 --- !u!82 &3532208750152196890
 AudioSource:
   m_ObjectHideFlags: 0
@@ -902,6 +905,23 @@ AudioSource:
     m_PreInfinity: 2
     m_PostInfinity: 2
     m_RotationOrder: 4
+--- !u!114 &1083044039433684494
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2999445646774287700}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c05c288da519119458ede78a9696415b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CrackHeadProximity
+  playerHead: {fileID: 0}
+  portalSurface: {fileID: 1482220657050816702}
+  crackOpening: {fileID: 6600739072107610326}
+  hideDistance: 0.45
+  revealDistance: 0.65
 --- !u!1 &3301006357137429573
 GameObject:
   m_ObjectHideFlags: 0
@@ -1041,7 +1061,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Meta.XR.BuildingBlocks::Meta.XR.BuildingBlocks.BuildingBlock
   blockId: f8766c17-aaf8-4b55-9431-de8deea83842
-  instanceId: 4599764c-8be9-45a1-971f-f3b4d1dec5d9
+  instanceId: 775817b5-58bd-4373-b193-315fdd6caa28
   version: 1
   installationRoutineCheckpoint:
     _installationRoutineId: f8338144-8280-4ff6-9455-ae2bb9c20fe8
@@ -9752,11 +9772,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1565758457365371578, guid: b3d7b3c0cc413a4409035e93468d3571, type: 3}
       propertyPath: instanceId
-      value: c2e453ef-11fa-4c8b-900c-10700b48749f
+      value: 3c16ce55-7ec1-4f39-b689-7f706ec0b734
       objectReference: {fileID: 0}
     - target: {fileID: 2184755215409928469, guid: b3d7b3c0cc413a4409035e93468d3571, type: 3}
       propertyPath: instanceId
-      value: db6a8329-58ad-409b-a3d2-e66103ad7643
+      value: fd2bf2db-eb79-4ceb-8f72-7cadc8980526
       objectReference: {fileID: 0}
     - target: {fileID: 2214519783125386176, guid: b3d7b3c0cc413a4409035e93468d3571, type: 3}
       propertyPath: _interactorFilters.Array.size
@@ -10076,7 +10096,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4490836577545092019, guid: b3d7b3c0cc413a4409035e93468d3571, type: 3}
       propertyPath: instanceId
-      value: eff81455-7274-414a-b63e-296fb9c45e4e
+      value: dbfca25c-58b0-4d30-a26f-e163c4e4d799
       objectReference: {fileID: 0}
     - target: {fileID: 4659394327879611534, guid: b3d7b3c0cc413a4409035e93468d3571, type: 3}
       propertyPath: _interactorFilters.Array.size
@@ -10088,7 +10108,7 @@ PrefabInstance:
       objectReference: {fileID: 5504150975839370863}
     - target: {fileID: 4738556991356453310, guid: b3d7b3c0cc413a4409035e93468d3571, type: 3}
       propertyPath: instanceId
-      value: 47e9494d-cd9b-46b0-9bf8-530b0c8565b7
+      value: d87567a0-8b48-4ae5-8b84-62d09d52c816
       objectReference: {fileID: 0}
     - target: {fileID: 4859623702220459347, guid: b3d7b3c0cc413a4409035e93468d3571, type: 3}
       propertyPath: _interactorFilters.Array.size
@@ -10188,7 +10208,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5717338380115109293, guid: b3d7b3c0cc413a4409035e93468d3571, type: 3}
       propertyPath: instanceId
-      value: 663e4f01-294e-4464-9d1f-4363a8076f46
+      value: 65360d07-da5e-408c-8131-8c6fdb5485f9
       objectReference: {fileID: 0}
     - target: {fileID: 6543873166798747775, guid: b3d7b3c0cc413a4409035e93468d3571, type: 3}
       propertyPath: m_Enabled
@@ -10272,7 +10292,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7557219102181686340, guid: b3d7b3c0cc413a4409035e93468d3571, type: 3}
       propertyPath: instanceId
-      value: 032cb2ab-7674-4799-8bb3-3e9e6181b520
+      value: 2f989589-c230-4622-a426-479af75e4ea6
       objectReference: {fileID: 0}
     - target: {fileID: 7827275851563618244, guid: b3d7b3c0cc413a4409035e93468d3571, type: 3}
       propertyPath: _whenSelect.m_PersistentCalls.m_Calls.Array.size
@@ -10372,7 +10392,7 @@ PrefabInstance:
       objectReference: {fileID: 5585535840693031485}
     - target: {fileID: 8072312977706313673, guid: b3d7b3c0cc413a4409035e93468d3571, type: 3}
       propertyPath: instanceId
-      value: 642b8198-f553-4177-8ca5-8969e2f67d90
+      value: 47a2b2d5-1c5d-4718-9fbe-638bef882ca6
       objectReference: {fileID: 0}
     - target: {fileID: 8132644024147389774, guid: b3d7b3c0cc413a4409035e93468d3571, type: 3}
       propertyPath: m_Enabled
@@ -10472,7 +10492,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8644704073994683091, guid: b3d7b3c0cc413a4409035e93468d3571, type: 3}
       propertyPath: instanceId
-      value: 591e3eb7-79e1-4660-a55a-450e45fdf410
+      value: c6729dc9-0088-4b38-a800-1b1f8822156a
       objectReference: {fileID: 0}
     - target: {fileID: 8908468566831354665, guid: b3d7b3c0cc413a4409035e93468d3571, type: 3}
       propertyPath: _whenSelect.m_PersistentCalls.m_Calls.Array.size

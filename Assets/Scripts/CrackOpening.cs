@@ -35,13 +35,23 @@ public class CrackOpening : MonoBehaviour
 
     private bool isClosing = false;
 
+    private bool waitingToReopen = false;
+
+    private bool leftWasKinematic;
+    private bool rightWasKinematic;
+
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
+        leftWasKinematic = leftEdge.GetComponent<Rigidbody>().isKinematic;
+        rightWasKinematic = rightEdge.GetComponent<Rigidbody>().isKinematic;
+
         leftStartX = leftEdge.localPosition.x;
         rightStartX = rightEdge.localPosition.x;
+
         initialSeparation = Mathf.Abs(rightStartX - leftStartX);
         voidRenderer = voidSurface.GetComponent<MeshRenderer>();
+
         rimRenderer.enabled = voidRenderer.enabled;
         audioSource = GetComponent<AudioSource>();
 
@@ -121,16 +131,27 @@ public class CrackOpening : MonoBehaviour
 
     public void ClosePortal()
     {
-        if (!isOpen || isClosing)
+        BeginClosing(false);
+    }
+
+    public void ClosePortalForReopen()
+    {
+        BeginClosing(true);
+    }
+
+    private void BeginClosing(bool canReopen)
+    {
+        if (!isOpen || isClosing || waitingToReopen)
             return;
 
         isClosing = true;
-        StartCoroutine(ClosePortalRoutine());
+        StartCoroutine(ClosePortalRoutine(canReopen));
     }
 
-    private IEnumerator ClosePortalRoutine()
+    private IEnumerator ClosePortalRoutine(bool canReopen)
     {
-        yield return new WaitForSeconds(closingDelay);
+        if (!canReopen)
+            yield return new WaitForSeconds(closingDelay);
         audioSource.Stop();
 
         puzzleAnchor.SetActive(false);
@@ -169,7 +190,31 @@ public class CrackOpening : MonoBehaviour
         UpdateVoidSurface();
 
         Debug.Log("Portal Closed!");
+
+        if (canReopen)
+        {
+            waitingToReopen = true;
+            isClosing = false;
+        }
     }
 
+    public void EnableReopening()
+    {
+        if (!waitingToReopen)
+            return;
 
+        leftEdge.GetComponent<Rigidbody>().isKinematic =
+            leftWasKinematic;
+
+        rightEdge.GetComponent<Rigidbody>().isKinematic =
+            rightWasKinematic;
+
+        waitingToReopen = false;
+        isOpen = false;
+
+        leftGrabInteraction.SetActive(true);
+        rightGrabInteraction.SetActive(true);
+
+        Debug.Log("Portal Ready to Reopen");
+    }
 }
