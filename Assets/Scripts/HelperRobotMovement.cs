@@ -21,6 +21,8 @@ public class HelperRobotMovement : MonoBehaviour
     [SerializeField] private float movementSmoothTime = 0.5f;
     [SerializeField] private float rotationSpeed = 120f;
 
+    [SerializeField] private HelperPuzzleDisplay helperPuzzleDisplay;
+
     private Transform assistAnchor;
     private Vector3 velocity;
 
@@ -29,6 +31,14 @@ public class HelperRobotMovement : MonoBehaviour
     {
         if (playerHead == null)
         return;
+
+        if (currentState == RobotState.Assisting &&
+            helperPuzzleDisplay != null &&
+            helperPuzzleDisplay.IsHoldingPiece)
+        {
+            velocity = Vector3.zero;
+            return;
+        }
 
         Vector3 targetPosition;
         Quaternion targetRotation = transform.rotation;

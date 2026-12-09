@@ -1,4 +1,6 @@
 using UnityEngine;
+using Oculus.Interaction;
+using Oculus.Interaction.HandGrab;
 
 public class HelperPuzzleDisplay : MonoBehaviour
 {
@@ -8,9 +10,38 @@ public class HelperPuzzleDisplay : MonoBehaviour
     [SerializeField] private int columns = 2;
     [SerializeField] private float horizontalSpacing = 0.18f;
     [SerializeField] private float verticalSpacing = 0.18f;
+    [SerializeField] private HelperPuzzleDisplay helperPuzzleDisplay;
 
     private GameObject activePieces;
     private PuzzleTag[] spawnedPieces;
+    private HandGrabInteractable[] pieceGrabInteractables;
+    public bool IsHoldingPiece { get; private set; }
+
+
+    void Update()
+    {
+        bool wasHoldingPiece = IsHoldingPiece;
+        IsHoldingPiece = false;
+
+        if (pieceGrabInteractables != null)
+        {
+            foreach (var interactable in pieceGrabInteractables)
+            {
+                if (interactable != null &&
+                    interactable.isActiveAndEnabled &&
+                    interactable.State == InteractableState.Select)
+                {
+                    IsHoldingPiece = true;
+                    break;
+                }
+            }
+        }
+
+        if (wasHoldingPiece != IsHoldingPiece)
+        {
+            Debug.Log($"Holding puzzle piece: {IsHoldingPiece}");
+        }
+    }
 
     public void ShowPieces(GameObject piecesPrefab)
     {
@@ -34,6 +65,9 @@ public class HelperPuzzleDisplay : MonoBehaviour
         PuzzleTag[] pieces =
             activePieces.GetComponentsInChildren<PuzzleTag>(true);
         spawnedPieces = pieces;
+
+        pieceGrabInteractables =
+            activePieces.GetComponentsInChildren<HandGrabInteractable>(true);
 
         int pieceCount = pieces.Length;
         Debug.Log($"Puzzle pieces found: {pieceCount}");
@@ -85,6 +119,9 @@ public class HelperPuzzleDisplay : MonoBehaviour
             Destroy(activePieces);
             activePieces = null;
         }
+
+        pieceGrabInteractables = null;
+        IsHoldingPiece = false;
     }
 
 }

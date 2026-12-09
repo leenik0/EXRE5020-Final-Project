@@ -18,6 +18,7 @@ public class CrackFacePlayer : MonoBehaviour
          if (isLeftHeld || isRightHeld)
         return;
 
+
         if (playerHead == null || portalCenter == null)
             return;
 

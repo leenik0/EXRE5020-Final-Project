@@ -6087,6 +6087,10 @@ PrefabInstance:
       propertyPath: flipDirection
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 8576205396997459297, guid: 260b4b557786a54438e62642524accfa, type: 3}
+      propertyPath: helperPuzzleDisplay
+      value: 
+      objectReference: {fileID: 5759333105389788659}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects:
@@ -7320,6 +7324,10 @@ PrefabInstance:
       propertyPath: heightOffset
       value: 0.3
       objectReference: {fileID: 0}
+    - target: {fileID: 5033203581958063838, guid: 4c368e31f339bde4da10af34473c91b5, type: 3}
+      propertyPath: helperPuzzleDisplay
+      value: 
+      objectReference: {fileID: 5759333105389788659}
     - target: {fileID: 6982064840606581863, guid: 4c368e31f339bde4da10af34473c91b5, type: 3}
       propertyPath: verticalSpacing
       value: 0.25
