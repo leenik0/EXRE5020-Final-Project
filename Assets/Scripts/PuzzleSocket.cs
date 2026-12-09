@@ -2,6 +2,7 @@ using Oculus.Interaction;
 using UnityEngine;
 
 [RequireComponent(typeof(AudioSource))]
+[RequireComponent(typeof(SnapInteractable))]
 public class PuzzleSocket : MonoBehaviour
 {
     [SerializeField] private SnapInteractable snapInteractable;
@@ -14,6 +15,10 @@ public class PuzzleSocket : MonoBehaviour
     private void Start()
     {
         audioSource = GetComponent<AudioSource>();
+        if (!snapInteractable)
+        {
+            snapInteractable = GetComponent<SnapInteractable>();
+        }
     }
 
     public void OnPieceSnapped()
