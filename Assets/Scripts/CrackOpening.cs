@@ -16,11 +16,25 @@ public class CrackOpening : MonoBehaviour
     [SerializeField] private Transform voidSurface;
 
     [SerializeField] private GameObject puzzleAnchor;
+    [SerializeField] private HelperRobotMovement helperRobot;
+    [SerializeField] private Transform helperAssistAnchor;
+    [SerializeField] private HelperPuzzleDisplay helperPuzzleDisplay;
+    [SerializeField] private GameObject puzzlePiecesPrefab;
 
     [SerializeField] private float closingDelay = 0.75f;
     [SerializeField] private float closingDuration = 1.5f;
 
     [SerializeField] private MeshRenderer rimRenderer;
+
+    [SerializeField] private MeshRenderer crackFissureRenderer;
+
+    [SerializeField] private AudioSource portalLoopAudio;
+    [SerializeField] private float portalMaxVolume = 0.5f;
+
+    [Header("Helper Dialogue")]
+    [SerializeField] private HelperDialogue helperDialogue;
+    [SerializeField] private AudioClip completionClip;
+
 
     [Header("Audio")]
 
@@ -35,13 +49,23 @@ public class CrackOpening : MonoBehaviour
 
     private bool isClosing = false;
 
+    private bool waitingToReopen = false;
+
+    private bool leftWasKinematic;
+    private bool rightWasKinematic;
+
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
+        leftWasKinematic = leftEdge.GetComponent<Rigidbody>().isKinematic;
+        rightWasKinematic = rightEdge.GetComponent<Rigidbody>().isKinematic;
+
         leftStartX = leftEdge.localPosition.x;
         rightStartX = rightEdge.localPosition.x;
+
         initialSeparation = Mathf.Abs(rightStartX - leftStartX);
         voidRenderer = voidSurface.GetComponent<MeshRenderer>();
+
         rimRenderer.enabled = voidRenderer.enabled;
         audioSource = GetComponent<AudioSource>();
 
@@ -68,8 +92,13 @@ public class CrackOpening : MonoBehaviour
         {
             isOpen = true;
             LockCrackOpen();
+        
+
             puzzleAnchor.SetActive(true);
-            // Optionally, you can add any additional logic here when the crack is fully open
+
+            helperRobot?.EnterAssistanceMode(helperAssistAnchor);
+
+            helperPuzzleDisplay?.ShowPieces(puzzlePiecesPrefab);
         }
     }
 
@@ -95,6 +124,29 @@ public class CrackOpening : MonoBehaviour
         // Hide the portal when closed
         voidRenderer.enabled = openingWidth > 0.005f;
         rimRenderer.enabled = voidRenderer.enabled;
+
+        crackFissureRenderer.enabled = !voidRenderer.enabled;
+
+        // Calculate how open the portal is (0 to 1)
+        float openAmount = Mathf.InverseLerp(
+            0.005f,
+            maxTravelDistance * 2f * openThreshold,
+            openingWidth
+        );
+
+        // Adjust the portal sound volume
+        portalLoopAudio.volume = openAmount * portalMaxVolume;
+
+        // Start and stop the portal sound
+        if (voidRenderer.enabled)
+        {
+            if (!portalLoopAudio.isPlaying)
+                portalLoopAudio.Play();
+        }
+        else
+        {
+            portalLoopAudio.Stop();
+        }
     }
 
     private void LockCrackOpen()
@@ -121,19 +173,37 @@ public class CrackOpening : MonoBehaviour
 
     public void ClosePortal()
     {
-        if (!isOpen || isClosing)
+        if (!isOpen || isClosing || waitingToReopen)
+        return;
+
+        helperDialogue?.PlayDialogue(completionClip);
+
+        BeginClosing(false);
+    }
+
+    public void ClosePortalForReopen()
+    {
+        BeginClosing(true);
+    }
+
+    private void BeginClosing(bool canReopen)
+    {
+        if (!isOpen || isClosing || waitingToReopen)
             return;
 
         isClosing = true;
-        StartCoroutine(ClosePortalRoutine());
+        StartCoroutine(ClosePortalRoutine(canReopen));
     }
 
-    private IEnumerator ClosePortalRoutine()
+    private IEnumerator ClosePortalRoutine(bool canReopen)
     {
-        yield return new WaitForSeconds(closingDelay);
+        if (!canReopen)
+            yield return new WaitForSeconds(closingDelay);
         audioSource.Stop();
-
+        
+        helperPuzzleDisplay?.ClearPieces();
         puzzleAnchor.SetActive(false);
+        helperRobot?.ExitAssistanceMode();
 
         Vector3 leftFrom = leftEdge.localPosition;
         Vector3 rightFrom = rightEdge.localPosition;
@@ -160,6 +230,7 @@ public class CrackOpening : MonoBehaviour
             rightEdge.localPosition = Vector3.Lerp(
                 rightFrom, rightTarget, t);
 
+            UpdateVoidSurface();
             yield return null;
         }
 
@@ -169,7 +240,35 @@ public class CrackOpening : MonoBehaviour
         UpdateVoidSurface();
 
         Debug.Log("Portal Closed!");
+
+        if (canReopen)
+        {
+            waitingToReopen = true;
+            isClosing = false;
+        }
+        else 
+        {
+            Destroy(gameObject);
+        }
     }
 
+    public void EnableReopening()
+    {
+        if (!waitingToReopen)
+            return;
 
+        leftEdge.GetComponent<Rigidbody>().isKinematic =
+            leftWasKinematic;
+
+        rightEdge.GetComponent<Rigidbody>().isKinematic =
+            rightWasKinematic;
+
+        waitingToReopen = false;
+        isOpen = false;
+
+        leftGrabInteraction.SetActive(true);
+        rightGrabInteraction.SetActive(true);
+
+        Debug.Log("Portal Ready to Reopen");
+    }
 }

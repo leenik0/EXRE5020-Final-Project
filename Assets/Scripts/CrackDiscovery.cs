@@ -10,6 +10,10 @@ public class CrackDiscovery : MonoBehaviour
     [SerializeField] private GameObject[] revealObjects;
     [SerializeField] private Transform discoveryPoint;
 
+    [Header("Helper Dialogue")]
+    [SerializeField] private HelperDialogue helperDialogue;
+    [SerializeField] private AudioClip discoveryClip;
+
     private bool isRevealed = false;
     private AudioSource audioSource;
 
@@ -45,6 +49,8 @@ public class CrackDiscovery : MonoBehaviour
             {
                 obj.SetActive(true);
             }
+
+            helperDialogue?.PlayDialogue(discoveryClip);
 
             StartCoroutine(FadeOutAudio());
         }
