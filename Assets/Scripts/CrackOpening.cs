@@ -26,7 +26,8 @@ public class CrackOpening : MonoBehaviour
 
     [SerializeField] private MeshRenderer rimRenderer;
 
-    
+    [SerializeField] private MeshRenderer crackFissureRenderer;
+
 
     [Header("Audio")]
 
@@ -115,6 +116,8 @@ public class CrackOpening : MonoBehaviour
         // Hide the portal when closed
         voidRenderer.enabled = openingWidth > 0.005f;
         rimRenderer.enabled = voidRenderer.enabled;
+
+        crackFissureRenderer.enabled = !voidRenderer.enabled;
     }
 
     private void LockCrackOpen()
@@ -207,6 +210,10 @@ public class CrackOpening : MonoBehaviour
         {
             waitingToReopen = true;
             isClosing = false;
+        }
+        else 
+        {
+            Destroy(gameObject);
         }
     }
 
