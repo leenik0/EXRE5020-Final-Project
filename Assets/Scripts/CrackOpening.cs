@@ -1,6 +1,7 @@
 using UnityEngine;
 using System.Collections;
 
+[RequireComponent(typeof(AudioSource))]
 public class CrackOpening : MonoBehaviour
 {
 
@@ -21,6 +22,11 @@ public class CrackOpening : MonoBehaviour
 
     [SerializeField] private MeshRenderer rimRenderer;
 
+    [Header("Audio")]
+
+    public AudioClip audioClip;
+    private AudioSource audioSource;
+
     private float leftStartX;
     private float rightStartX;
     private bool isOpen = false;
@@ -37,6 +43,7 @@ public class CrackOpening : MonoBehaviour
         initialSeparation = Mathf.Abs(rightStartX - leftStartX);
         voidRenderer = voidSurface.GetComponent<MeshRenderer>();
         rimRenderer.enabled = voidRenderer.enabled;
+        audioSource = GetComponent<AudioSource>();
 
         UpdateVoidSurface();
         puzzleAnchor.SetActive(false);
@@ -47,12 +54,12 @@ public class CrackOpening : MonoBehaviour
     {
         UpdateVoidSurface();
 
-        
+
         if (isOpen)
             return;
 
         float leftDistance = leftStartX - leftEdge.localPosition.x;
-        float rightDistance = rightEdge.localPosition.x - rightStartX;    
+        float rightDistance = rightEdge.localPosition.x - rightStartX;
 
         float leftProgress = Mathf.Clamp01(leftDistance / maxTravelDistance);
         float rightProgress = Mathf.Clamp01(rightDistance / maxTravelDistance);
@@ -86,7 +93,7 @@ public class CrackOpening : MonoBehaviour
         voidSurface.localPosition = position;
 
         // Hide the portal when closed
-        voidRenderer.enabled = openingWidth > 0.005f; 
+        voidRenderer.enabled = openingWidth > 0.005f;
         rimRenderer.enabled = voidRenderer.enabled;
     }
 
@@ -115,7 +122,7 @@ public class CrackOpening : MonoBehaviour
     public void ClosePortal()
     {
         if (!isOpen || isClosing)
-         return;
+            return;
 
         isClosing = true;
         StartCoroutine(ClosePortalRoutine());
@@ -124,6 +131,7 @@ public class CrackOpening : MonoBehaviour
     private IEnumerator ClosePortalRoutine()
     {
         yield return new WaitForSeconds(closingDelay);
+        audioSource.Stop();
 
         puzzleAnchor.SetActive(false);
 
@@ -137,6 +145,7 @@ public class CrackOpening : MonoBehaviour
         rightTarget.x = rightStartX;
 
         float elapsed = 0f;
+        audioSource.PlayOneShot(audioClip);
 
         while (elapsed < closingDuration)
         {
@@ -162,5 +171,5 @@ public class CrackOpening : MonoBehaviour
         Debug.Log("Portal Closed!");
     }
 
-    
+
 }
