@@ -28,6 +28,13 @@ public class CrackOpening : MonoBehaviour
 
     [SerializeField] private MeshRenderer crackFissureRenderer;
 
+    [SerializeField] private AudioSource portalLoopAudio;
+    [SerializeField] private float portalMaxVolume = 0.5f;
+
+    [Header("Helper Dialogue")]
+    [SerializeField] private HelperDialogue helperDialogue;
+    [SerializeField] private AudioClip completionClip;
+
 
     [Header("Audio")]
 
@@ -85,6 +92,7 @@ public class CrackOpening : MonoBehaviour
         {
             isOpen = true;
             LockCrackOpen();
+        
 
             puzzleAnchor.SetActive(true);
 
@@ -118,6 +126,27 @@ public class CrackOpening : MonoBehaviour
         rimRenderer.enabled = voidRenderer.enabled;
 
         crackFissureRenderer.enabled = !voidRenderer.enabled;
+
+        // Calculate how open the portal is (0 to 1)
+        float openAmount = Mathf.InverseLerp(
+            0.005f,
+            maxTravelDistance * 2f * openThreshold,
+            openingWidth
+        );
+
+        // Adjust the portal sound volume
+        portalLoopAudio.volume = openAmount * portalMaxVolume;
+
+        // Start and stop the portal sound
+        if (voidRenderer.enabled)
+        {
+            if (!portalLoopAudio.isPlaying)
+                portalLoopAudio.Play();
+        }
+        else
+        {
+            portalLoopAudio.Stop();
+        }
     }
 
     private void LockCrackOpen()
@@ -144,6 +173,11 @@ public class CrackOpening : MonoBehaviour
 
     public void ClosePortal()
     {
+        if (!isOpen || isClosing || waitingToReopen)
+        return;
+
+        helperDialogue?.PlayDialogue(completionClip);
+
         BeginClosing(false);
     }
 
@@ -196,6 +230,7 @@ public class CrackOpening : MonoBehaviour
             rightEdge.localPosition = Vector3.Lerp(
                 rightFrom, rightTarget, t);
 
+            UpdateVoidSurface();
             yield return null;
         }
 
