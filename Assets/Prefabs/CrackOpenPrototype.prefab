@@ -356,7 +356,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Meta.XR.BuildingBlocks::Meta.XR.BuildingBlocks.BuildingBlock
   blockId: f8766c17-aaf8-4b55-9431-de8deea83842
-  instanceId: 1efcf537-783e-4663-9183-37556171ed00
+  instanceId: 5f73f6b8-d177-46f8-8de4-dd9877dcfcf3
   version: 1
   installationRoutineCheckpoint:
     _installationRoutineId: f8338144-8280-4ff6-9455-ae2bb9c20fe8
@@ -5428,7 +5428,7 @@ AudioSource:
   m_audioClip: {fileID: 0}
   m_Resource: {fileID: 8300000, guid: cb11d75236f23ec4b8ed4deda1a6cae4, type: 3}
   m_PlayOnAwake: 1
-  m_Volume: 0.7
+  m_Volume: 1
   m_Pitch: 1
   Loop: 1
   Mute: 0
@@ -5532,6 +5532,8 @@ MonoBehaviour:
   - {fileID: 1397057755241244986}
   - {fileID: 4438511401645986370}
   discoveryPoint: {fileID: 5035481503876344475}
+  helperDialogue: {fileID: 0}
+  discoveryClip: {fileID: 0}
 --- !u!1 &2999445646774287700
 GameObject:
   m_ObjectHideFlags: 0
@@ -5603,6 +5605,9 @@ MonoBehaviour:
   rimRenderer: {fileID: 2665853334102679317}
   crackFissureRenderer: {fileID: 51631648550178826}
   portalLoopAudio: {fileID: 1125102916942880801}
+  portalMaxVolume: 0.5
+  helperDialogue: {fileID: 0}
+  completionClip: {fileID: 0}
   audioClip: {fileID: 0}
 --- !u!114 &8576205396997459297
 MonoBehaviour:
@@ -5874,7 +5879,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Meta.XR.BuildingBlocks::Meta.XR.BuildingBlocks.BuildingBlock
   blockId: f8766c17-aaf8-4b55-9431-de8deea83842
-  instanceId: 6e13586b-100a-45a0-bfad-50f026b898f5
+  instanceId: 70ac58c3-da96-44da-87c3-b40a6e90b00b
   version: 1
   installationRoutineCheckpoint:
     _installationRoutineId: f8338144-8280-4ff6-9455-ae2bb9c20fe8

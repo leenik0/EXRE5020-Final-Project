@@ -4318,6 +4318,7 @@ GameObject:
   - component: {fileID: 407266189}
   - component: {fileID: 364253342}
   - component: {fileID: 364253341}
+  - component: {fileID: 407266191}
   m_Layer: 0
   m_Name: Stencil_L1
   m_TagString: Untagged
@@ -4406,6 +4407,14 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
+--- !u!33 &407266191
+MeshFilter:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 407266187}
+  m_Mesh: {fileID: -3316296760857632273, guid: b40cd076824731f4cb23324ea087d633, type: 3}
 --- !u!1 &470627758
 GameObject:
   m_ObjectHideFlags: 0
