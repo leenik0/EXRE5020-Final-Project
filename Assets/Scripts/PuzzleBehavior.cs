@@ -7,8 +7,8 @@ public class PuzzleBehavior : MonoBehaviour
     [SerializeField] private UnityEvent onPuzzleCompleted;
 
     private int piecesCompleted = 0;
-    private bool puzzleCompleted = false;
-    private bool completionTriggered = false;
+    public bool puzzleCompleted = false;
+    public bool completionTriggered = false;
 
     public void addPiece(string tag)
     {
