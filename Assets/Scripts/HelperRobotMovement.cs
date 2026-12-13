@@ -11,6 +11,9 @@ public class HelperRobotMovement : MonoBehaviour
 
     [SerializeField] private RobotState currentState = RobotState.Following;
     [SerializeField] private Transform playerHead;
+    [SerializeField] private HelperPuzzleDisplay helperPuzzleDisplay;
+    [SerializeField] private Camera playerCamera;
+    
 
     [Header("Follow Settings")]
     [SerializeField] private float sideOffset = 0.8f;
@@ -21,10 +24,6 @@ public class HelperRobotMovement : MonoBehaviour
     [SerializeField] private float movementSmoothTime = 0.5f;
     [SerializeField] private float rotationSpeed = 120f;
 
-    [SerializeField] private HelperPuzzleDisplay helperPuzzleDisplay;
-
-    [SerializeField] private Camera playerCamera;
-
     [Header("Tag Along Settings")]
     [SerializeField] private float preferredDistance = 1.2f;
     [SerializeField] private float preferredAngle = 30f;
@@ -34,12 +33,14 @@ public class HelperRobotMovement : MonoBehaviour
     [SerializeField] private float verticalTolerance = 0.3f;
     [SerializeField] private float tagAlongSmoothTime = 0.35f;
     [SerializeField] private float tagAlongMaxSpeed = 2.5f;
+    [SerializeField] private float repositionDelay = 0.75f;
 
     private Transform assistAnchor;
     private Vector3 velocity;
 
     private Vector3 tagAlongVelocity;
     private bool isReturningToZone;
+    private float outOfViewTimer = 0f;
 
 
     void LateUpdate()
@@ -106,6 +107,9 @@ public class HelperRobotMovement : MonoBehaviour
 
     public void EnterAssistanceMode(Transform anchor)
     {
+
+        outOfViewTimer = 0f;
+        
         if (anchor == null)
             return;
 
@@ -157,6 +161,18 @@ public class HelperRobotMovement : MonoBehaviour
         if (playerCamera == null)
             return;
 
+        bool isVisible = IsRobotVisible();
+
+        // Track how long the robot has been out of view
+        if (isVisible)
+        {
+            outOfViewTimer = 0f;
+        }
+        else
+        {
+            outOfViewTimer += Time.deltaTime;
+        }
+
         Vector3 offset = transform.position - playerHead.position;
 
         Vector3 horizontalOffset = offset;
@@ -166,7 +182,10 @@ public class HelperRobotMovement : MonoBehaviour
 
         Vector3 targetPosition;
 
-        if (IsRobotVisible() && currentDistance > 0.001f)
+        bool shouldReposition = !isVisible &&
+            outOfViewTimer >= repositionDelay;
+
+        if (!shouldReposition && currentDistance > 0.001f)
         {
             bool correctDistance = Mathf.Abs(
                 currentDistance - preferredDistance) <= distanceTolerance;
@@ -180,7 +199,7 @@ public class HelperRobotMovement : MonoBehaviour
                 return;
             }
 
-            // Maintain the robot's current bearing
+            // Maintain distance and height without changing bearing
             Vector3 direction = horizontalOffset.normalized;
 
             targetPosition = playerHead.position
@@ -193,7 +212,7 @@ public class HelperRobotMovement : MonoBehaviour
             targetPosition = GetTagAlongPosition(playerHead);
         }
 
-            transform.position = Vector3.SmoothDamp(
+        transform.position = Vector3.SmoothDamp(
             transform.position,
             targetPosition,
             ref tagAlongVelocity,
