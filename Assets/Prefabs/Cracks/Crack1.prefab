@@ -207,7 +207,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SnapRotationFilter
   _targetPose: {fileID: 5737398826165529490}
-  _maxAngleDifference: 15
+  _maxAngleDifference: 20
+  _maxSnapDistance: 0.08
   _logAngles: 0
 --- !u!114 &1838262629164505700
 MonoBehaviour:
@@ -604,7 +605,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SnapRotationFilter
   _targetPose: {fileID: 5217071860807703751}
-  _maxAngleDifference: 15
+  _maxAngleDifference: 20
+  _maxSnapDistance: 0.08
   _logAngles: 0
 --- !u!114 &4762173210371739353
 MonoBehaviour:
@@ -1001,7 +1003,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SnapRotationFilter
   _targetPose: {fileID: 6312579415229215142}
-  _maxAngleDifference: 15
+  _maxAngleDifference: 20
+  _maxSnapDistance: 0.08
   _logAngles: 0
 --- !u!114 &1705939226503692833
 MonoBehaviour:
@@ -1529,7 +1532,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SnapRotationFilter
   _targetPose: {fileID: 1290982602236365247}
-  _maxAngleDifference: 15
+  _maxAngleDifference: 20
+  _maxSnapDistance: 0.08
   _logAngles: 0
 --- !u!114 &6780105625148686823
 MonoBehaviour:
@@ -1926,7 +1930,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SnapRotationFilter
   _targetPose: {fileID: 8008212492893979416}
-  _maxAngleDifference: 180
+  _maxAngleDifference: 20
+  _maxSnapDistance: 0.08
   _logAngles: 0
 --- !u!114 &3105394454140574290
 MonoBehaviour:
@@ -2509,7 +2514,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SnapRotationFilter
   _targetPose: {fileID: 2492311281011662851}
-  _maxAngleDifference: 15
+  _maxAngleDifference: 20
+  _maxSnapDistance: 0.08
   _logAngles: 0
 --- !u!114 &3795752395316220536
 MonoBehaviour:
@@ -3693,8 +3699,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SnapRotationFilter
   _targetPose: {fileID: 518076945955947768}
-  _maxAngleDifference: 15
-  _logAngles: 1
+  _maxAngleDifference: 20
+  _maxSnapDistance: 0.08
+  _logAngles: 0
 --- !u!82 &6589374922030669112
 AudioSource:
   m_ObjectHideFlags: 0
@@ -4165,7 +4172,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SnapRotationFilter
   _targetPose: {fileID: 2011983127495714714}
-  _maxAngleDifference: 15
+  _maxAngleDifference: 20
+  _maxSnapDistance: 0.08
   _logAngles: 0
 --- !u!114 &7783149518108766819
 MonoBehaviour:
@@ -4557,7 +4565,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1656960038101164474, guid: ffcda1a57f98b8148a4ac437bb4e3861, type: 3}
       propertyPath: instanceId
-      value: 4923328a-5e5b-465b-b280-fc00b8de5632
+      value: 767f261e-66cf-4f44-9101-e5b704c687a4
       objectReference: {fileID: 0}
     - target: {fileID: 5126980595762595555, guid: ffcda1a57f98b8148a4ac437bb4e3861, type: 3}
       propertyPath: m_LocalPosition.x
@@ -4601,7 +4609,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6344810801822506377, guid: ffcda1a57f98b8148a4ac437bb4e3861, type: 3}
       propertyPath: instanceId
-      value: 7957b4fa-f44b-47c0-9a31-e31a4e847fc5
+      value: fcd05a56-91d1-4858-925f-1292e33fbd3f
       objectReference: {fileID: 0}
     - target: {fileID: 8203828085570418082, guid: ffcda1a57f98b8148a4ac437bb4e3861, type: 3}
       propertyPath: puzzlePiecesPrefab

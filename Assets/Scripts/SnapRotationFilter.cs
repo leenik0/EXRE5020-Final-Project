@@ -3,31 +3,45 @@ using Oculus.Interaction;
 
 public class SnapRotationFilter : MonoBehaviour, IGameObjectFilter
 {
-    [Tooltip("Leave empty to use this GameObject's transform")]
     [SerializeField] private Transform _targetPose;
 
-    [SerializeField] private float _maxAngleDifference = 45f;
+    [Header("Snapping Requirements")]
+    [SerializeField] private float _maxAngleDifference = 10f;
+    [SerializeField] private float _maxSnapDistance = 0.05f;
 
-    [SerializeField] private bool _logAngles = true;
+    [Header("Debug")]
+    [SerializeField] private bool _logAngles = false;
 
     public bool Filter(GameObject go)
     {
-        if (go == null) return false;
+        if (go == null)
+            return false;
 
-        Transform target = _targetPose != null ? _targetPose : transform;
+        Transform target = _targetPose != null
+            ? _targetPose : transform;
 
-        // Grab the SnapInteractor's SnapPose (the exact transform Meta aligns to the socket)
-        SnapInteractor interactor = go.GetComponentInChildren<SnapInteractor>();
-        if (interactor == null) interactor = go.GetComponentInParent<SnapInteractor>();
+        SnapInteractor interactor =
+            go.GetComponentInChildren<SnapInteractor>();
 
-        Quaternion currentRot = interactor != null ? interactor.SnapPose.rotation : go.transform.rotation;
-        float angle = Quaternion.Angle(currentRot, target.rotation);
+        if (interactor == null)
+            interactor = go.GetComponentInParent<SnapInteractor>();
+
+        Pose currentPose = interactor != null
+            ? interactor.SnapPose
+            : new Pose(go.transform.position, go.transform.rotation);
+
+        float distance = Vector3.Distance(
+            currentPose.position, target.position);
+
+        float angle = Quaternion.Angle(
+            currentPose.rotation, target.rotation);
 
         if (_logAngles)
         {
-            Debug.Log($"[SnapFilter] Object: {go.name} | Angle off: {angle:F1}° (Allowed: {_maxAngleDifference}°)");
+            Debug.Log($"Distance: {distance:F3} | Angle: {angle:F1}");
         }
 
-        return angle <= _maxAngleDifference;
+        return distance <= _maxSnapDistance &&
+               angle <= _maxAngleDifference;
     }
 }

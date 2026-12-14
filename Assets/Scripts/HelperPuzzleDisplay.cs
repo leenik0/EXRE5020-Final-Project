@@ -5,6 +5,7 @@ using Oculus.Interaction.HandGrab;
 public class HelperPuzzleDisplay : MonoBehaviour
 {
     [SerializeField] private Transform pieceAnchor;
+    [SerializeField] private bool randomizeRotations = true;
 
     [Header("Display Settings")]
     [SerializeField] private int columns = 2;
@@ -55,9 +56,28 @@ public class HelperPuzzleDisplay : MonoBehaviour
         activePieces.transform.localPosition = Vector3.zero;
         activePieces.transform.localRotation =  Quaternion.Euler(0f, 180f, 0f);
 
+        Debug.Log("Helper displayed puzzle pieces");
+
         ArrangePieces();
 
-        Debug.Log("Helper displayed puzzle pieces");
+        foreach (var snap in activePieces.GetComponentsInChildren<SnapInteractor>())
+        {
+                snap.PointableElement.WhenPointerEventRaised += evt =>
+                {
+                    if (evt.Type == PointerEventType.Select ||
+                        evt.Type == PointerEventType.Unselect ||
+                        evt.Type == PointerEventType.Cancel)
+                    {
+                        Debug.Log(
+                            $"[SNAP DEBUG] {snap.gameObject.name}" +
+                            $" | Event: {evt.Type}" +
+                            $" | State: {snap.State}" +
+                            $" | Target: {snap.Interactable?.name ?? "None"}" +
+                            $" | From Snap: {evt.Identifier == snap.Identifier}"
+                        );
+                    }
+                };
+        }
     }
 
     private void ArrangePieces()
@@ -94,6 +114,15 @@ public class HelperPuzzleDisplay : MonoBehaviour
 
             pieces[i].transform.position =
                 pieceAnchor.TransformPoint(gridPosition);
+
+            if (randomizeRotations)
+                {
+                    float randomAngle = Random.Range(1, 4) * 90f;
+
+                    pieces[i].transform.rotation =
+                        Quaternion.AngleAxis(randomAngle, pieceAnchor.forward)
+                        * pieces[i].transform.rotation;
+                }
         }
     }
 
