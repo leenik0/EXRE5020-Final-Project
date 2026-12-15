@@ -5243,7 +5243,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Meta.XR.BuildingBlocks::Meta.XR.BuildingBlocks.BuildingBlock
   blockId: f8766c17-aaf8-4b55-9431-de8deea83842
-  instanceId: ec2082c7-358b-4560-87a0-297896508f9d
+  instanceId: 0fe178fa-2ee2-40d6-9167-6deb414716d3
   version: 1
   installationRoutineCheckpoint:
     _installationRoutineId: f8338144-8280-4ff6-9455-ae2bb9c20fe8
@@ -10499,7 +10499,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Meta.XR.BuildingBlocks::Meta.XR.BuildingBlocks.BuildingBlock
   blockId: f8766c17-aaf8-4b55-9431-de8deea83842
-  instanceId: 8f0f4442-95fd-4eb6-a8bd-85f2a884511f
+  instanceId: 06757d95-70cb-4ef8-a7be-1b037d99f1d3
   version: 1
   installationRoutineCheckpoint:
     _installationRoutineId: f8338144-8280-4ff6-9455-ae2bb9c20fe8
@@ -10820,7 +10820,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CrackDiscovery
   playerHead: {fileID: 0}
-  revealDistance: 1.5
+  revealDistance: 0.7
   fadeDuration: 1.5
   revealObjects:
   - {fileID: 8896050744049544696}
