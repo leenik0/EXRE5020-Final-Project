@@ -525,7 +525,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Oculus.Interaction::Oculus.Interaction.TagSet
   _tags:
-  - P5
+  - P6
 --- !u!114 &5742855748209240637
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -538,7 +538,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d0bad12db037daf42838417cb601ae84, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PuzzleTag
-  puzzleTag: P5
+  puzzleTag: P6
 --- !u!1 &2256721934062724149
 GameObject:
   m_ObjectHideFlags: 0

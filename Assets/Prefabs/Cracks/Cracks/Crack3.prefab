@@ -222,7 +222,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SnapRotationFilter
   _targetPose: {fileID: 1270298634450147378}
-  _maxAngleDifference: 180
+  _maxAngleDifference: 20
   _maxSnapDistance: 0.08
   _logAngles: 1
 --- !u!82 &5916378760939955018
@@ -620,7 +620,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SnapRotationFilter
   _targetPose: {fileID: 5587647057481982536}
-  _maxAngleDifference: 180
+  _maxAngleDifference: 20
   _maxSnapDistance: 0.08
   _logAngles: 1
 --- !u!82 &9222741634825565894
@@ -1018,7 +1018,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SnapRotationFilter
   _targetPose: {fileID: 8282353174305391529}
-  _maxAngleDifference: 180
+  _maxAngleDifference: 20
   _maxSnapDistance: 0.08
   _logAngles: 1
 --- !u!82 &1463203420541182291
@@ -1696,7 +1696,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SnapRotationFilter
   _targetPose: {fileID: 6058716747652718566}
-  _maxAngleDifference: 180
+  _maxAngleDifference: 20
   _maxSnapDistance: 0.08
   _logAngles: 1
 --- !u!82 &2720552539502322073
@@ -2670,7 +2670,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SnapRotationFilter
   _targetPose: {fileID: 115247061735972041}
-  _maxAngleDifference: 180
+  _maxAngleDifference: 20
   _maxSnapDistance: 0.08
   _logAngles: 1
 --- !u!82 &3573469307602109641
@@ -3792,7 +3792,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SnapRotationFilter
   _targetPose: {fileID: 1215784220464403949}
-  _maxAngleDifference: 180
+  _maxAngleDifference: 20
   _maxSnapDistance: 0.08
   _logAngles: 1
 --- !u!82 &8840998259388445870
@@ -4721,7 +4721,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1656960038101164474, guid: ffcda1a57f98b8148a4ac437bb4e3861, type: 3}
       propertyPath: instanceId
-      value: 90c64df9-3771-46ff-b598-39ad53174a20
+      value: 109266a2-0ffc-4909-9f08-2ac0a0b91950
       objectReference: {fileID: 0}
     - target: {fileID: 5126980595762595555, guid: ffcda1a57f98b8148a4ac437bb4e3861, type: 3}
       propertyPath: m_LocalPosition.x
@@ -4765,7 +4765,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6344810801822506377, guid: ffcda1a57f98b8148a4ac437bb4e3861, type: 3}
       propertyPath: instanceId
-      value: e4255c2a-312f-470f-9c22-b5832b4d44f1
+      value: cb863d67-4904-4ca2-8b1d-043a561f4561
       objectReference: {fileID: 0}
     - target: {fileID: 8203828085570418082, guid: ffcda1a57f98b8148a4ac437bb4e3861, type: 3}
       propertyPath: puzzlePiecesPrefab
