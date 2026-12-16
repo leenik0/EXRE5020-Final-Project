@@ -716,6 +716,10 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 920671547}
     - target: {fileID: 192524563048421311, guid: 84a89b52a9fb71348abbc77276052ac2, type: 3}
+      propertyPath: discoveryClip
+      value: 
+      objectReference: {fileID: 8300000, guid: 86bd6725b926dee44b175a0e0223d28b, type: 3}
+    - target: {fileID: 192524563048421311, guid: 84a89b52a9fb71348abbc77276052ac2, type: 3}
       propertyPath: helperDialogue
       value: 
       objectReference: {fileID: 5759333105389788661}
@@ -760,9 +764,25 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 217870272}
     - target: {fileID: 5879327343111505447, guid: 84a89b52a9fb71348abbc77276052ac2, type: 3}
+      propertyPath: closingDelay
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5879327343111505447, guid: 84a89b52a9fb71348abbc77276052ac2, type: 3}
+      propertyPath: completionClip
+      value: 
+      objectReference: {fileID: 8300000, guid: 827424518774ddb458354f03c7a3e9a1, type: 3}
+    - target: {fileID: 5879327343111505447, guid: 84a89b52a9fb71348abbc77276052ac2, type: 3}
       propertyPath: helperDialogue
       value: 
       objectReference: {fileID: 5759333105389788661}
+    - target: {fileID: 5879327343111505447, guid: 84a89b52a9fb71348abbc77276052ac2, type: 3}
+      propertyPath: closingDuration
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5879327343111505447, guid: 84a89b52a9fb71348abbc77276052ac2, type: 3}
+      propertyPath: portalMaxVolume
+      value: 0.3
+      objectReference: {fileID: 0}
     - target: {fileID: 5879327343111505447, guid: 84a89b52a9fb71348abbc77276052ac2, type: 3}
       propertyPath: helperPuzzleDisplay
       value: 
@@ -2599,9 +2619,25 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 217870272}
     - target: {fileID: 637530404285706828, guid: 3c799c6c0455c0a4bbf5ce35efd5c1b2, type: 3}
+      propertyPath: closingDelay
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 637530404285706828, guid: 3c799c6c0455c0a4bbf5ce35efd5c1b2, type: 3}
+      propertyPath: completionClip
+      value: 
+      objectReference: {fileID: 8300000, guid: 827424518774ddb458354f03c7a3e9a1, type: 3}
+    - target: {fileID: 637530404285706828, guid: 3c799c6c0455c0a4bbf5ce35efd5c1b2, type: 3}
       propertyPath: helperDialogue
       value: 
       objectReference: {fileID: 5759333105389788661}
+    - target: {fileID: 637530404285706828, guid: 3c799c6c0455c0a4bbf5ce35efd5c1b2, type: 3}
+      propertyPath: closingDuration
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 637530404285706828, guid: 3c799c6c0455c0a4bbf5ce35efd5c1b2, type: 3}
+      propertyPath: portalMaxVolume
+      value: 0.3
+      objectReference: {fileID: 0}
     - target: {fileID: 637530404285706828, guid: 3c799c6c0455c0a4bbf5ce35efd5c1b2, type: 3}
       propertyPath: helperPuzzleDisplay
       value: 
@@ -2686,6 +2722,10 @@ PrefabInstance:
       propertyPath: playerHead
       value: 
       objectReference: {fileID: 920671547}
+    - target: {fileID: 6621588352029893588, guid: 3c799c6c0455c0a4bbf5ce35efd5c1b2, type: 3}
+      propertyPath: discoveryClip
+      value: 
+      objectReference: {fileID: 8300000, guid: 86bd6725b926dee44b175a0e0223d28b, type: 3}
     - target: {fileID: 6621588352029893588, guid: 3c799c6c0455c0a4bbf5ce35efd5c1b2, type: 3}
       propertyPath: helperDialogue
       value: 
@@ -3174,13 +3214,33 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 217870272}
     - target: {fileID: 3122835035884981254, guid: dfb907defa24bcd4e9eb164c82e98660, type: 3}
+      propertyPath: closingDelay
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3122835035884981254, guid: dfb907defa24bcd4e9eb164c82e98660, type: 3}
+      propertyPath: completionClip
+      value: 
+      objectReference: {fileID: 8300000, guid: 827424518774ddb458354f03c7a3e9a1, type: 3}
+    - target: {fileID: 3122835035884981254, guid: dfb907defa24bcd4e9eb164c82e98660, type: 3}
       propertyPath: helperDialogue
       value: 
       objectReference: {fileID: 5759333105389788661}
     - target: {fileID: 3122835035884981254, guid: dfb907defa24bcd4e9eb164c82e98660, type: 3}
+      propertyPath: closingDuration
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3122835035884981254, guid: dfb907defa24bcd4e9eb164c82e98660, type: 3}
+      propertyPath: portalMaxVolume
+      value: 0.3
+      objectReference: {fileID: 0}
+    - target: {fileID: 3122835035884981254, guid: dfb907defa24bcd4e9eb164c82e98660, type: 3}
       propertyPath: helperPuzzleDisplay
       value: 
       objectReference: {fileID: 5759333105389788659}
+    - target: {fileID: 3122835035884981254, guid: dfb907defa24bcd4e9eb164c82e98660, type: 3}
+      propertyPath: puzzleInstructionsClip
+      value: 
+      objectReference: {fileID: 8300000, guid: 7fe6b6c7f84fd9d438a68d5cd2d04472, type: 3}
     - target: {fileID: 4475151123369681201, guid: dfb907defa24bcd4e9eb164c82e98660, type: 3}
       propertyPath: playerHead
       value: 
@@ -3274,9 +3334,17 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 920671547}
     - target: {fileID: 8676999330277580190, guid: dfb907defa24bcd4e9eb164c82e98660, type: 3}
+      propertyPath: discoveryClip
+      value: 
+      objectReference: {fileID: 8300000, guid: 86bd6725b926dee44b175a0e0223d28b, type: 3}
+    - target: {fileID: 8676999330277580190, guid: dfb907defa24bcd4e9eb164c82e98660, type: 3}
       propertyPath: helperDialogue
       value: 
       objectReference: {fileID: 5759333105389788661}
+    - target: {fileID: 8676999330277580190, guid: dfb907defa24bcd4e9eb164c82e98660, type: 3}
+      propertyPath: openingInstructionsClip
+      value: 
+      objectReference: {fileID: 8300000, guid: 2890a72dedd27b540a0547099393c4e3, type: 3}
     - target: {fileID: 8777660440002550160, guid: dfb907defa24bcd4e9eb164c82e98660, type: 3}
       propertyPath: _maxSnapDistance
       value: 0.1
@@ -5775,6 +5843,26 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 623869831139303048, guid: 4c368e31f339bde4da10af34473c91b5, type: 3}
+      propertyPath: Priority
+      value: 64
+      objectReference: {fileID: 0}
+    - target: {fileID: 623869831139303048, guid: 4c368e31f339bde4da10af34473c91b5, type: 3}
+      propertyPath: MaxDistance
+      value: 15
+      objectReference: {fileID: 0}
+    - target: {fileID: 623869831139303048, guid: 4c368e31f339bde4da10af34473c91b5, type: 3}
+      propertyPath: MinDistance
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 623869831139303048, guid: 4c368e31f339bde4da10af34473c91b5, type: 3}
+      propertyPath: DopplerLevel
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 623869831139303048, guid: 4c368e31f339bde4da10af34473c91b5, type: 3}
+      propertyPath: panLevelCustomCurve.m_Curve.Array.data[0].value
+      value: 0.5
+      objectReference: {fileID: 0}
     - target: {fileID: 794607530457188233, guid: 4c368e31f339bde4da10af34473c91b5, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0
@@ -5869,8 +5957,12 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8386856362798757558, guid: 4c368e31f339bde4da10af34473c91b5, type: 3}
       propertyPath: m_IsActive
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 8719321814887206962, guid: 4c368e31f339bde4da10af34473c91b5, type: 3}
+      propertyPath: introClip
+      value: 
+      objectReference: {fileID: 8300000, guid: cfe2ed15a75661844b8c2d14e7af7510, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []

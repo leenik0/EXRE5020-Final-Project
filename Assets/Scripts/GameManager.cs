@@ -62,6 +62,8 @@ public class GameManager : MonoBehaviour
     private void Start()
     {
         currentState = GameState.WaitingToStart;
+
+        helperRobot.gameObject.SetActive(false);
     }
 
    [ContextMenu("Test Start Game")]
@@ -196,9 +198,16 @@ public class GameManager : MonoBehaviour
 
     private IEnumerator PlayVictoryDialogue()
     {
+        // Wait for the final portal to close.
         yield return new WaitUntil(() => activeCrack == null);
 
-        helperDialogue?.PlayDialogue(victoryClip);
+        // Allow the current voice line to finish.
+        yield return new WaitUntil(() =>
+            !helperDialogue.IsPlaying);
+
+        helperDialogue.PlayDialogue(
+            victoryClip,
+            HelperDialogue.DialoguePriority.High);
     }
 
     private IEnumerator ProgressToNextPuzzle()
@@ -245,7 +254,9 @@ public class GameManager : MonoBehaviour
 
         Debug.Log("Defeat! Time has expired!");
 
-        helperDialogue?.PlayDialogue(defeatClip);
+        helperDialogue?.PlayDialogue(
+            defeatClip,
+            HelperDialogue.DialoguePriority.High);
     }
 
     public void BeginPreparation()

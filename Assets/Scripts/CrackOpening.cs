@@ -35,6 +35,9 @@ public class CrackOpening : MonoBehaviour
     [Header("Helper Dialogue")]
     [SerializeField] private HelperDialogue helperDialogue;
     [SerializeField] private AudioClip completionClip;
+    [SerializeField] private AudioClip puzzleInstructionsClip;
+
+    private bool puzzleInstructionsPlayed = false;
 
     [Header("HUD")]
     [SerializeField] private Transform hudAnchor;
@@ -105,7 +108,33 @@ public class CrackOpening : MonoBehaviour
             helperRobot?.EnterAssistanceMode(helperAssistAnchor);
 
             helperPuzzleDisplay?.ShowPieces(puzzlePiecesPrefab);
+
+            StartCoroutine(PlayPuzzleInstructions());
         }
+    }
+
+    private IEnumerator PlayPuzzleInstructions()
+    {
+        if (helperDialogue == null ||
+            puzzleInstructionsClip == null ||
+            puzzleInstructionsPlayed)
+            yield break;
+
+        // Allow previous dialogue to finish.
+        yield return new WaitUntil(() =>
+            !helperDialogue.IsIntroductionPending &&
+            !helperDialogue.IsPlaying);
+
+        // Ensure the instructions are still relevant.
+        if (!isOpen || isClosing || waitingToReopen ||
+            puzzleInstructionsPlayed)
+            yield break;
+
+        puzzleInstructionsPlayed = true;
+
+        helperDialogue.PlayDialogue(
+            puzzleInstructionsClip,
+            HelperDialogue.DialoguePriority.Medium);
     }
 
     private void UpdateVoidSurface()
@@ -180,9 +209,11 @@ public class CrackOpening : MonoBehaviour
     public void ClosePortal()
     {
         if (!isOpen || isClosing || waitingToReopen)
-        return;
+            return;
 
-        helperDialogue?.PlayDialogue(completionClip);
+        helperDialogue?.PlayDialogue(
+            completionClip,
+            HelperDialogue.DialoguePriority.Medium);
 
         BeginClosing(false);
     }

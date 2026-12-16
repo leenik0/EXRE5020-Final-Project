@@ -13,6 +13,7 @@ public class CrackDiscovery : MonoBehaviour
     [Header("Helper Dialogue")]
     [SerializeField] private HelperDialogue helperDialogue;
     [SerializeField] private AudioClip discoveryClip;
+    [SerializeField] private AudioClip openingInstructionsClip;
 
     private bool isRevealed = false;
     private AudioSource audioSource;
@@ -50,7 +51,7 @@ public class CrackDiscovery : MonoBehaviour
                 obj.SetActive(true);
             }
 
-            helperDialogue?.PlayDialogue(discoveryClip);
+            StartCoroutine(PlayDiscoveryDialogue());
 
             StartCoroutine(FadeOutAudio());
         }
@@ -79,5 +80,36 @@ public class CrackDiscovery : MonoBehaviour
 
         audioSource.volume = 0f;
         audioSource.Stop();
+    }
+
+    private IEnumerator PlayDiscoveryDialogue()
+    {
+        if (helperDialogue == null)
+            yield break;
+
+        if (openingInstructionsClip != null)
+        {
+            // Wait for the introduction and current dialogue.
+            yield return new WaitUntil(() =>
+                !helperDialogue.IsIntroductionPending &&
+                !helperDialogue.IsPlaying);
+
+            // Skip opening instructions if already opened.
+            CrackOpening opening =
+                GetComponentInParent<CrackOpening>();
+
+            if (opening != null && opening.IsOpen)
+                yield break;
+
+            helperDialogue.PlayDialogue(
+                openingInstructionsClip,
+                HelperDialogue.DialoguePriority.Medium);
+        }
+        else
+        {
+            helperDialogue.PlayDialogue(
+                discoveryClip,
+                HelperDialogue.DialoguePriority.Low);
+        }
     }
 }
