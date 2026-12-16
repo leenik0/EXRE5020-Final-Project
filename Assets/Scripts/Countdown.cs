@@ -5,8 +5,7 @@ using TMPro;
 public class Countdown : MonoBehaviour
 {
     [Header("Timer Settings")]
-    [SerializeField] private float timeRemaining = 300f; // 5 minutes in seconds
-    [SerializeField] private bool startOnAwake = true;
+    [SerializeField] private float gameDuration = 300f;
 
     [Header("UI Reference")]
     [SerializeField] private TextMeshProUGUI timerText;
@@ -14,56 +13,62 @@ public class Countdown : MonoBehaviour
     [Header("Events")]
     public UnityEvent onTimerFinished;
 
-    private bool isRunning = false;
+    private float timeRemaining;
+    private bool isRunning;
+
+    public float TimeRemaining => timeRemaining;
+    public float GameDuration => gameDuration;
+    public bool IsRunning => isRunning;
 
     private void Start()
     {
-        UpdateTimerDisplay(timeRemaining);
-        if (startOnAwake)
-        {
-            isRunning = true;
-        }
+        ResetTimer();
     }
 
     private void Update()
     {
-        if (!isRunning) return;
+        if (!isRunning)
+            return;
 
-        if (timeRemaining > 0f)
+        timeRemaining = Mathf.Max(
+            0f, timeRemaining - Time.deltaTime);
+
+        UpdateTimerDisplay();
+
+        if (timeRemaining <= 0f)
         {
-            timeRemaining -= Time.deltaTime;
-            
-            // Clamp to 0 so it never displays negative numbers
-            if (timeRemaining <= 0f)
-            {
-                timeRemaining = 0f;
-                isRunning = false;
-                onTimerFinished?.Invoke();
-            }
-
-            UpdateTimerDisplay(timeRemaining);
+            isRunning = false;
+            onTimerFinished?.Invoke();
         }
     }
 
-    private void UpdateTimerDisplay(float timeToDisplay)
+    private void UpdateTimerDisplay()
     {
-        if (timeToDisplay > 0f) 
-        {
-            timeToDisplay += 1f;
-        }
+        if (timerText == null)
+            return;
 
-        int minutes = Mathf.FloorToInt(timeToDisplay / 60f);
-        int seconds = Mathf.FloorToInt(timeToDisplay % 60f);
+        int totalSeconds = Mathf.CeilToInt(timeRemaining);
+        int minutes = totalSeconds / 60;
+        int seconds = totalSeconds % 60;
 
-        timerText.text = string.Format("{0:00}:{1:00}", minutes, seconds);
+        timerText.text = $"{minutes:00}:{seconds:00}";
     }
 
-    public void StartTimer() => isRunning = true;
-    public void PauseTimer() => isRunning = false;
+    public void StartTimer()
+    {
+        isRunning = true;
+    }
+
+    public void PauseTimer()
+    {
+        isRunning = false;
+    }
+
     public void ResetTimer()
     {
         isRunning = false;
-        timeRemaining = 300f;
-        UpdateTimerDisplay(timeRemaining);
+        timeRemaining = gameDuration;
+
+        UpdateTimerDisplay();
     }
 }

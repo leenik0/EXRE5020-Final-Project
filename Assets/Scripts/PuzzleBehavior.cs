@@ -9,7 +9,7 @@ public class PuzzleBehavior : MonoBehaviour
     private int piecesCompleted = 0;
     public bool puzzleCompleted = false;
     public bool completionTriggered = false;
-
+    public UnityEvent OnPuzzleCompleted => onPuzzleCompleted;
     public void addPiece(string tag)
     {
         piecesCompleted += 1;
