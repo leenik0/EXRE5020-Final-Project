@@ -3053,6 +3053,13 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PuzzleBehavior
   sockets:
   - {fileID: 6556778766827413337}
+  - {fileID: 660107428144754062}
+  - {fileID: 1031489353600909114}
+  - {fileID: 4379508924539360622}
+  - {fileID: 2283254912813932704}
+  - {fileID: 7545109570456496997}
+  - {fileID: 6373652457812509027}
+  - {fileID: 705837507323965144}
   onPuzzleCompleted:
     m_PersistentCalls:
       m_Calls:

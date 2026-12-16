@@ -77,7 +77,7 @@ MonoBehaviour:
   completionClip: {fileID: 8300000, guid: c2e6fbc470785714ea73ff260f37427f, type: 3}
   puzzleInstructionsClip: {fileID: 0}
   hudAnchor: {fileID: 5979209314644274428}
-  audioClip: {fileID: 0}
+  audioClip: {fileID: 8300000, guid: b6cd776b17bfcba43a76ae8def213f5c, type: 3}
 --- !u!114 &7247908058783701141
 MonoBehaviour:
   m_ObjectHideFlags: 0

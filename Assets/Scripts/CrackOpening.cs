@@ -47,7 +47,7 @@ public class CrackOpening : MonoBehaviour
     [Header("Audio")]
 
     public AudioClip audioClip;
-    private AudioSource audioSource;
+    [SerializeField] private float closeSoundVolume = 0.5f;
 
     private float leftStartX;
     private float rightStartX;
@@ -76,7 +76,6 @@ public class CrackOpening : MonoBehaviour
         voidRenderer = voidSurface.GetComponent<MeshRenderer>();
 
         rimRenderer.enabled = voidRenderer.enabled;
-        audioSource = GetComponent<AudioSource>();
 
         UpdateVoidSurface();
         puzzleAnchor.SetActive(false);
@@ -236,7 +235,6 @@ public class CrackOpening : MonoBehaviour
     {
         if (!canReopen)
             yield return new WaitForSeconds(closingDelay);
-        audioSource.Stop();
         
         helperPuzzleDisplay?.ClearPieces();
         puzzleAnchor.SetActive(false);
@@ -252,7 +250,10 @@ public class CrackOpening : MonoBehaviour
         rightTarget.x = rightStartX;
 
         float elapsed = 0f;
-        audioSource.PlayOneShot(audioClip);
+        // The close sound plays on its own temporary source, so it is not
+        // faded with the portal loop or cut off when this crack is destroyed.
+        if (audioClip != null)
+            AudioSource.PlayClipAtPoint(audioClip, voidSurface.position, closeSoundVolume);
 
         while (elapsed < closingDuration)
         {

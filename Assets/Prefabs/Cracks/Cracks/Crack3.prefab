@@ -224,7 +224,7 @@ MonoBehaviour:
   _targetPose: {fileID: 1270298634450147378}
   _maxAngleDifference: 20
   _maxSnapDistance: 0.08
-  _logAngles: 1
+  _logAngles: 0
 --- !u!82 &5916378760939955018
 AudioSource:
   m_ObjectHideFlags: 0
@@ -622,7 +622,7 @@ MonoBehaviour:
   _targetPose: {fileID: 5587647057481982536}
   _maxAngleDifference: 20
   _maxSnapDistance: 0.08
-  _logAngles: 1
+  _logAngles: 0
 --- !u!82 &9222741634825565894
 AudioSource:
   m_ObjectHideFlags: 0
@@ -1020,7 +1020,7 @@ MonoBehaviour:
   _targetPose: {fileID: 8282353174305391529}
   _maxAngleDifference: 20
   _maxSnapDistance: 0.08
-  _logAngles: 1
+  _logAngles: 0
 --- !u!82 &1463203420541182291
 AudioSource:
   m_ObjectHideFlags: 0
@@ -1698,7 +1698,7 @@ MonoBehaviour:
   _targetPose: {fileID: 6058716747652718566}
   _maxAngleDifference: 20
   _maxSnapDistance: 0.08
-  _logAngles: 1
+  _logAngles: 0
 --- !u!82 &2720552539502322073
 AudioSource:
   m_ObjectHideFlags: 0
@@ -2672,7 +2672,7 @@ MonoBehaviour:
   _targetPose: {fileID: 115247061735972041}
   _maxAngleDifference: 20
   _maxSnapDistance: 0.08
-  _logAngles: 1
+  _logAngles: 0
 --- !u!82 &3573469307602109641
 AudioSource:
   m_ObjectHideFlags: 0
@@ -3794,7 +3794,7 @@ MonoBehaviour:
   _targetPose: {fileID: 1215784220464403949}
   _maxAngleDifference: 20
   _maxSnapDistance: 0.08
-  _logAngles: 1
+  _logAngles: 0
 --- !u!82 &8840998259388445870
 AudioSource:
   m_ObjectHideFlags: 0
