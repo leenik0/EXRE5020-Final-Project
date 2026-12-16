@@ -59,7 +59,7 @@ MonoBehaviour:
   rightEdge: {fileID: 2403478059643667919}
   leftGrabInteraction: {fileID: 5486512504185569462}
   rightGrabInteraction: {fileID: 7402465293098623053}
-  maxTravelDistance: 0.4
+  maxTravelDistance: 0.45
   openThreshold: 0.6
   voidSurface: {fileID: 7406900678406718436}
   puzzleAnchor: {fileID: 1689251207838525490}
@@ -67,14 +67,15 @@ MonoBehaviour:
   helperAssistAnchor: {fileID: 2156229047515726423}
   helperPuzzleDisplay: {fileID: 0}
   puzzlePiecesPrefab: {fileID: 0}
-  closingDelay: 0.75
-  closingDuration: 0.75
+  closingDelay: 1
+  closingDuration: 1
   rimRenderer: {fileID: 7943204395115806392}
   crackFissureRenderer: {fileID: 7940650506484028061}
   portalLoopAudio: {fileID: 5136897458690826603}
   portalMaxVolume: 0.5
   helperDialogue: {fileID: 0}
   completionClip: {fileID: 8300000, guid: c2e6fbc470785714ea73ff260f37427f, type: 3}
+  puzzleInstructionsClip: {fileID: 0}
   hudAnchor: {fileID: 5979209314644274428}
   audioClip: {fileID: 0}
 --- !u!114 &7247908058783701141
@@ -10862,6 +10863,7 @@ MonoBehaviour:
   discoveryPoint: {fileID: 2592750471326775068}
   helperDialogue: {fileID: 0}
   discoveryClip: {fileID: 8300000, guid: 283f52ef7266f324eaa7100f01c5f689, type: 3}
+  openingInstructionsClip: {fileID: 0}
 --- !u!1 &8315691235551857749
 GameObject:
   m_ObjectHideFlags: 0
@@ -10878,6 +10880,7 @@ GameObject:
   - component: {fileID: 2004035393248446442}
   - component: {fileID: 7782158102527609558}
   - component: {fileID: 7070804201779780684}
+  - component: {fileID: 154027690544574033}
   m_Layer: 0
   m_Name: RightEdge
   m_TagString: Untagged
@@ -10894,8 +10897,8 @@ Transform:
   m_GameObject: {fileID: 8315691235551857749}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0.158, y: 1.4, z: 0.7}
-  m_LocalScale: {x: 0.08, y: 0.35, z: 0.08}
+  m_LocalPosition: {x: 0.107, y: 1.4, z: 0.7}
+  m_LocalScale: {x: 0.08, y: 0.08, z: 0.08}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 4025214982194191160}
@@ -10909,7 +10912,7 @@ MeshFilter:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 8315691235551857749}
-  m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
+  m_Mesh: {fileID: 10207, guid: 0000000000000000e000000000000000, type: 0}
 --- !u!23 &9096035812029153685
 MeshRenderer:
   m_ObjectHideFlags: 0
@@ -10976,7 +10979,7 @@ BoxCollider:
   m_LayerOverridePriority: 0
   m_IsTrigger: 0
   m_ProvidesContacts: 0
-  m_Enabled: 1
+  m_Enabled: 0
   serializedVersion: 3
   m_Size: {x: 1.5, y: 1, z: 1}
   m_Center: {x: 0, y: 0, z: 0}
@@ -11078,6 +11081,27 @@ MonoBehaviour:
   idleColor: {r: 1, g: 0.05882353, b: 0.90588236, a: 1}
   hoverColor: {r: 0.6509804, g: 0.32941177, b: 1, a: 1}
   grabbedColor: {r: 1, g: 1, b: 1, a: 1}
+--- !u!135 &154027690544574033
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8315691235551857749}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 0.5
+  m_Center: {x: 0.0000009536743, y: 0, z: -0.0000009536743}
 --- !u!1 &8591598870069881089
 GameObject:
   m_ObjectHideFlags: 0
@@ -15939,6 +15963,7 @@ GameObject:
   - component: {fileID: 7252163617559264515}
   - component: {fileID: 5527844835409551463}
   - component: {fileID: 5626660920376954671}
+  - component: {fileID: 4742086214634891556}
   m_Layer: 0
   m_Name: LeftEdge
   m_TagString: Untagged
@@ -15955,8 +15980,8 @@ Transform:
   m_GameObject: {fileID: 8896050744049544696}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -0.065, y: 1.4, z: 0.7}
-  m_LocalScale: {x: 0.08, y: 0.35, z: 0.08}
+  m_LocalPosition: {x: -0.014, y: 1.4, z: 0.7}
+  m_LocalScale: {x: 0.08, y: 0.08, z: 0.08}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 2458592905646113571}
@@ -15970,7 +15995,7 @@ MeshFilter:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 8896050744049544696}
-  m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
+  m_Mesh: {fileID: 10207, guid: 0000000000000000e000000000000000, type: 0}
 --- !u!23 &5681609109726672491
 MeshRenderer:
   m_ObjectHideFlags: 0
@@ -16037,7 +16062,7 @@ BoxCollider:
   m_LayerOverridePriority: 0
   m_IsTrigger: 0
   m_ProvidesContacts: 0
-  m_Enabled: 1
+  m_Enabled: 0
   serializedVersion: 3
   m_Size: {x: 1.5, y: 1, z: 1}
   m_Center: {x: 0, y: 0, z: 0}
@@ -16139,3 +16164,24 @@ MonoBehaviour:
   idleColor: {r: 1, g: 0.05882353, b: 0.90588236, a: 1}
   hoverColor: {r: 0.6509804, g: 0.32941177, b: 1, a: 1}
   grabbedColor: {r: 1, g: 1, b: 1, a: 1}
+--- !u!135 &4742086214634891556
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8896050744049544696}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 0.5
+  m_Center: {x: 0, y: 0, z: -0.0000009536743}
