@@ -30,10 +30,15 @@ public class CrackOpening : MonoBehaviour
 
     [SerializeField] private AudioSource portalLoopAudio;
     [SerializeField] private float portalMaxVolume = 0.5f;
+    
 
     [Header("Helper Dialogue")]
     [SerializeField] private HelperDialogue helperDialogue;
     [SerializeField] private AudioClip completionClip;
+
+    [Header("HUD")]
+    [SerializeField] private Transform hudAnchor;
+    public Transform HUDAnchor => hudAnchor;
 
 
     [Header("Audio")]
@@ -53,6 +58,7 @@ public class CrackOpening : MonoBehaviour
 
     private bool leftWasKinematic;
     private bool rightWasKinematic;
+    public bool IsOpen => isOpen;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()

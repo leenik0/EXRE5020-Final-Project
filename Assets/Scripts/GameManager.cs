@@ -18,6 +18,9 @@ public class GameManager : MonoBehaviour
 
     [Header("Puzzle Progression")]
     [SerializeField] private GameObject[] crackTemplates;
+    private int completedPuzzleCount = 0;
+    public int CompletedPuzzleCount => completedPuzzleCount;
+    public int TotalPuzzleCount => crackTemplates.Length;
 
     [Header("Game Dialogue")]
     [SerializeField] private HelperDialogue helperDialogue;
@@ -28,6 +31,7 @@ public class GameManager : MonoBehaviour
     private int currentPuzzleIndex = 0;
 
     public GameState CurrentState => currentState;
+    
 
     [Header("Portal Placement")]
     [SerializeField] private Transform playerHead;
@@ -110,6 +114,7 @@ public class GameManager : MonoBehaviour
 
         currentState = GameState.Playing;
         currentPuzzleIndex = 0;
+        completedPuzzleCount = 0;
 
         SpawnCurrentCrack();
         countdown.ResetTimer();
@@ -170,18 +175,22 @@ public class GameManager : MonoBehaviour
         if (currentState != GameState.Playing)
             return;
 
+        completedPuzzleCount++;
+
         Debug.Log($"Puzzle {currentPuzzleIndex + 1} Completed!");
 
         if (currentPuzzleIndex == crackTemplates.Length - 1)
         {
-                currentState = GameState.Victory;
-                countdown.PauseTimer();
+            currentState = GameState.Victory;
+            countdown.PauseTimer();
 
-                StartCoroutine(PlayVictoryDialogue());
+            StartCoroutine(PlayVictoryDialogue());
 
-                Debug.Log("Victory! All puzzles completed!");
-                return;
+            Debug.Log("Victory! All puzzles completed!");
+            return;
         }
+
+        StartCoroutine(ProgressToNextPuzzle());
     }
 
     private IEnumerator PlayVictoryDialogue()
@@ -246,6 +255,37 @@ public class GameManager : MonoBehaviour
         currentState = GameState.Preparing;
 
         StartCoroutine(PreparationRoutine());
+    }
+
+    public bool IsPuzzleActive
+    {
+        get
+        {
+            if (activeCrack == null)
+                return false;
+
+            CrackOpening crackOpening =
+                activeCrack.GetComponentInChildren<CrackOpening>();
+
+            return crackOpening != null && crackOpening.IsOpen;
+        }
+    }
+
+    public Transform ActivePuzzleHUDAnchor
+    {
+        get
+        {
+            if (activeCrack == null)
+                return null;
+
+            CrackOpening crackOpening =
+                activeCrack.GetComponentInChildren<CrackOpening>();
+
+            if (crackOpening == null || !crackOpening.IsOpen)
+                return null;
+
+            return crackOpening.HUDAnchor;
+        }
     }
 
     private IEnumerator PreparationRoutine()

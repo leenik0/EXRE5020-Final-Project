@@ -1380,6 +1380,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 534979280}
+  - component: {fileID: 534979281}
   m_Layer: 0
   m_Name: GameplayHUD
   m_TagString: Untagged
@@ -1403,6 +1404,37 @@ Transform:
   - {fileID: 755727368}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &534979281
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 534979279}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 36fc07b150d5b4d4d9b64d23e39e45f7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::GameplayHUDController
+  gameManager: {fileID: 548014801}
+  countdown: {fileID: 548014799}
+  playerHead: {fileID: 920671547}
+  hudCanvas: {fileID: 755727367}
+  timerText: {fileID: 1792352440}
+  stabilityBarFill: {fileID: 991441791}
+  puzzleIndicators:
+  - {fileID: 2090915023}
+  - {fileID: 1152247548}
+  - {fileID: 433785403}
+  progressText: {fileID: 223583737}
+  distanceFromPlayer: 0.8
+  heightOffset: -0.55
+  menuTilt: 25
+  followSpeed: 2.5
+  stabilityColor: {r: 0.65882355, g: 0.33333334, b: 0.96862745, a: 1}
+  warningColor: {r: 0.9372549, g: 0.26666668, b: 0.26666668, a: 1}
+  incompleteColor: {r: 0.4, g: 0.33333334, b: 0.4627451, a: 1}
+  warningThreshold: 30
 --- !u!1 &538235938
 GameObject:
   m_ObjectHideFlags: 0
@@ -1573,7 +1605,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4ca97954c6dcf2245b6d29b8a073cc7a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Countdown
-  gameDuration: 20
+  gameDuration: 300
   timerText: {fileID: 0}
   onTimerFinished:
     m_PersistentCalls:
@@ -1745,7 +1777,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!4 &611017851
 Transform:
   m_ObjectHideFlags: 0
@@ -3739,7 +3771,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4148778239110795873, guid: 0a7d2469f24041c4284c66706f84c45e, type: 3}
       propertyPath: m_IsActive
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 4397664628265918113, guid: 0a7d2469f24041c4284c66706f84c45e, type: 3}
       propertyPath: m_LocalPosition.x
@@ -4727,7 +4759,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8386856362798757558, guid: 4c368e31f339bde4da10af34473c91b5, type: 3}
       propertyPath: m_IsActive
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
