@@ -721,11 +721,19 @@ PrefabInstance:
       objectReference: {fileID: 5759333105389788661}
     - target: {fileID: 760376047561701788, guid: 84a89b52a9fb71348abbc77276052ac2, type: 3}
       propertyPath: _maxSnapDistance
-      value: 1
+      value: 0.1
+      objectReference: {fileID: 0}
+    - target: {fileID: 760376047561701788, guid: 84a89b52a9fb71348abbc77276052ac2, type: 3}
+      propertyPath: _maxAngleDifference
+      value: 30
       objectReference: {fileID: 0}
     - target: {fileID: 1752739572888444531, guid: 84a89b52a9fb71348abbc77276052ac2, type: 3}
       propertyPath: _maxSnapDistance
-      value: 1
+      value: 0.1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1752739572888444531, guid: 84a89b52a9fb71348abbc77276052ac2, type: 3}
+      propertyPath: _maxAngleDifference
+      value: 30
       objectReference: {fileID: 0}
     - target: {fileID: 3720404580542974130, guid: 84a89b52a9fb71348abbc77276052ac2, type: 3}
       propertyPath: m_Name
@@ -737,7 +745,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4384312286948773380, guid: 84a89b52a9fb71348abbc77276052ac2, type: 3}
       propertyPath: _maxSnapDistance
-      value: 1
+      value: 0.1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4384312286948773380, guid: 84a89b52a9fb71348abbc77276052ac2, type: 3}
+      propertyPath: _maxAngleDifference
+      value: 30
       objectReference: {fileID: 0}
     - target: {fileID: 4961830746400844560, guid: 84a89b52a9fb71348abbc77276052ac2, type: 3}
       propertyPath: playerHead
@@ -757,11 +769,19 @@ PrefabInstance:
       objectReference: {fileID: 5759333105389788659}
     - target: {fileID: 6987185531478805249, guid: 84a89b52a9fb71348abbc77276052ac2, type: 3}
       propertyPath: _maxSnapDistance
-      value: 1
+      value: 0.1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6987185531478805249, guid: 84a89b52a9fb71348abbc77276052ac2, type: 3}
+      propertyPath: _maxAngleDifference
+      value: 30
       objectReference: {fileID: 0}
     - target: {fileID: 7392647064258788046, guid: 84a89b52a9fb71348abbc77276052ac2, type: 3}
       propertyPath: _maxSnapDistance
-      value: 1
+      value: 0.1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7392647064258788046, guid: 84a89b52a9fb71348abbc77276052ac2, type: 3}
+      propertyPath: _maxAngleDifference
+      value: 30
       objectReference: {fileID: 0}
     - target: {fileID: 7451481062794540390, guid: 84a89b52a9fb71348abbc77276052ac2, type: 3}
       propertyPath: m_LocalPosition.x
@@ -805,7 +825,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7924846724101496624, guid: 84a89b52a9fb71348abbc77276052ac2, type: 3}
       propertyPath: _maxSnapDistance
-      value: 1
+      value: 0.1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7924846724101496624, guid: 84a89b52a9fb71348abbc77276052ac2, type: 3}
+      propertyPath: _maxAngleDifference
+      value: 30
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -2582,10 +2606,26 @@ PrefabInstance:
       propertyPath: helperPuzzleDisplay
       value: 
       objectReference: {fileID: 5759333105389788659}
+    - target: {fileID: 1272053191779112523, guid: 3c799c6c0455c0a4bbf5ce35efd5c1b2, type: 3}
+      propertyPath: _maxSnapDistance
+      value: 0.1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1272053191779112523, guid: 3c799c6c0455c0a4bbf5ce35efd5c1b2, type: 3}
+      propertyPath: _maxAngleDifference
+      value: 30
+      objectReference: {fileID: 0}
     - target: {fileID: 2131488303118524283, guid: 3c799c6c0455c0a4bbf5ce35efd5c1b2, type: 3}
       propertyPath: playerHead
       value: 
       objectReference: {fileID: 920671547}
+    - target: {fileID: 3412554861725385342, guid: 3c799c6c0455c0a4bbf5ce35efd5c1b2, type: 3}
+      propertyPath: _maxSnapDistance
+      value: 0.1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3412554861725385342, guid: 3c799c6c0455c0a4bbf5ce35efd5c1b2, type: 3}
+      propertyPath: _maxAngleDifference
+      value: 30
+      objectReference: {fileID: 0}
     - target: {fileID: 4478721097675161869, guid: 3c799c6c0455c0a4bbf5ce35efd5c1b2, type: 3}
       propertyPath: m_LocalPosition.x
       value: -0.889
@@ -2626,6 +2666,22 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 5048061644862213067, guid: 3c799c6c0455c0a4bbf5ce35efd5c1b2, type: 3}
+      propertyPath: _maxSnapDistance
+      value: 0.1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5048061644862213067, guid: 3c799c6c0455c0a4bbf5ce35efd5c1b2, type: 3}
+      propertyPath: _maxAngleDifference
+      value: 30
+      objectReference: {fileID: 0}
+    - target: {fileID: 5078833374967424548, guid: 3c799c6c0455c0a4bbf5ce35efd5c1b2, type: 3}
+      propertyPath: _maxSnapDistance
+      value: 0.1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5078833374967424548, guid: 3c799c6c0455c0a4bbf5ce35efd5c1b2, type: 3}
+      propertyPath: _maxAngleDifference
+      value: 30
+      objectReference: {fileID: 0}
     - target: {fileID: 6621588352029893588, guid: 3c799c6c0455c0a4bbf5ce35efd5c1b2, type: 3}
       propertyPath: playerHead
       value: 
@@ -2641,6 +2697,14 @@ PrefabInstance:
     - target: {fileID: 7705359718244613337, guid: 3c799c6c0455c0a4bbf5ce35efd5c1b2, type: 3}
       propertyPath: m_IsActive
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8437230399982367026, guid: 3c799c6c0455c0a4bbf5ce35efd5c1b2, type: 3}
+      propertyPath: _maxSnapDistance
+      value: 0.1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8437230399982367026, guid: 3c799c6c0455c0a4bbf5ce35efd5c1b2, type: 3}
+      propertyPath: _maxAngleDifference
+      value: 30
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -3049,6 +3113,22 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 597503389504548726, guid: dfb907defa24bcd4e9eb164c82e98660, type: 3}
+      propertyPath: _maxSnapDistance
+      value: 0.1
+      objectReference: {fileID: 0}
+    - target: {fileID: 597503389504548726, guid: dfb907defa24bcd4e9eb164c82e98660, type: 3}
+      propertyPath: _maxAngleDifference
+      value: 30
+      objectReference: {fileID: 0}
+    - target: {fileID: 1023616105436197607, guid: dfb907defa24bcd4e9eb164c82e98660, type: 3}
+      propertyPath: _maxSnapDistance
+      value: 0.1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1023616105436197607, guid: dfb907defa24bcd4e9eb164c82e98660, type: 3}
+      propertyPath: _maxAngleDifference
+      value: 30
+      objectReference: {fileID: 0}
     - target: {fileID: 2137488498425184071, guid: dfb907defa24bcd4e9eb164c82e98660, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0
@@ -3105,6 +3185,14 @@ PrefabInstance:
       propertyPath: playerHead
       value: 
       objectReference: {fileID: 920671547}
+    - target: {fileID: 4840041646338014648, guid: dfb907defa24bcd4e9eb164c82e98660, type: 3}
+      propertyPath: _maxSnapDistance
+      value: 0.1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4840041646338014648, guid: dfb907defa24bcd4e9eb164c82e98660, type: 3}
+      propertyPath: _maxAngleDifference
+      value: 30
+      objectReference: {fileID: 0}
     - target: {fileID: 5287385098695901843, guid: dfb907defa24bcd4e9eb164c82e98660, type: 3}
       propertyPath: m_Name
       value: Crack1
@@ -3114,8 +3202,20 @@ PrefabInstance:
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 5690638171638090529, guid: dfb907defa24bcd4e9eb164c82e98660, type: 3}
+      propertyPath: _maxSnapDistance
+      value: 0.1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5690638171638090529, guid: dfb907defa24bcd4e9eb164c82e98660, type: 3}
       propertyPath: _maxAngleDifference
-      value: 15
+      value: 30
+      objectReference: {fileID: 0}
+    - target: {fileID: 7321164074429693719, guid: dfb907defa24bcd4e9eb164c82e98660, type: 3}
+      propertyPath: _maxSnapDistance
+      value: 0.1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7321164074429693719, guid: dfb907defa24bcd4e9eb164c82e98660, type: 3}
+      propertyPath: _maxAngleDifference
+      value: 30
       objectReference: {fileID: 0}
     - target: {fileID: 7777613758912643518, guid: dfb907defa24bcd4e9eb164c82e98660, type: 3}
       propertyPath: sockets.Array.size
@@ -3149,9 +3249,25 @@ PrefabInstance:
       propertyPath: 'sockets.Array.data[7]'
       value: 
       objectReference: {fileID: 825327907}
+    - target: {fileID: 7840924666169887033, guid: dfb907defa24bcd4e9eb164c82e98660, type: 3}
+      propertyPath: _maxSnapDistance
+      value: 0.1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7840924666169887033, guid: dfb907defa24bcd4e9eb164c82e98660, type: 3}
+      propertyPath: _maxAngleDifference
+      value: 30
+      objectReference: {fileID: 0}
     - target: {fileID: 8456704591290492509, guid: dfb907defa24bcd4e9eb164c82e98660, type: 3}
       propertyPath: _logAngles
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8456704591290492509, guid: dfb907defa24bcd4e9eb164c82e98660, type: 3}
+      propertyPath: _maxSnapDistance
+      value: 0.1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8456704591290492509, guid: dfb907defa24bcd4e9eb164c82e98660, type: 3}
+      propertyPath: _maxAngleDifference
+      value: 30
       objectReference: {fileID: 0}
     - target: {fileID: 8676999330277580190, guid: dfb907defa24bcd4e9eb164c82e98660, type: 3}
       propertyPath: playerHead
@@ -3161,6 +3277,14 @@ PrefabInstance:
       propertyPath: helperDialogue
       value: 
       objectReference: {fileID: 5759333105389788661}
+    - target: {fileID: 8777660440002550160, guid: dfb907defa24bcd4e9eb164c82e98660, type: 3}
+      propertyPath: _maxSnapDistance
+      value: 0.1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8777660440002550160, guid: dfb907defa24bcd4e9eb164c82e98660, type: 3}
+      propertyPath: _maxAngleDifference
+      value: 30
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []

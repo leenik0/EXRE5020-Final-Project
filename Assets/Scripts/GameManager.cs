@@ -113,6 +113,7 @@ public class GameManager : MonoBehaviour
             Vector3.up, startForward).normalized;
 
         currentState = GameState.Playing;
+        helperRobot.gameObject.SetActive(true);
         currentPuzzleIndex = 0;
         completedPuzzleCount = 0;
 
@@ -318,6 +319,7 @@ public class GameManager : MonoBehaviour
         // Clear any remaining puzzle objects.
         helperPuzzleDisplay?.ClearPieces();
         helperRobot?.ExitAssistanceMode();
+        helperRobot.gameObject.SetActive(false);
 
         if (activeCrack != null)
         {
