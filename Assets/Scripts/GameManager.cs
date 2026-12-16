@@ -6,6 +6,7 @@ public class GameManager : MonoBehaviour
     public enum GameState
     {
         WaitingToStart,
+        Preparing,
         Playing,
         Victory,
         Defeat
@@ -17,6 +18,11 @@ public class GameManager : MonoBehaviour
 
     [Header("Puzzle Progression")]
     [SerializeField] private GameObject[] crackTemplates;
+
+    [Header("Game Dialogue")]
+    [SerializeField] private HelperDialogue helperDialogue;
+    [SerializeField] private AudioClip victoryClip;
+    [SerializeField] private AudioClip defeatClip;
 
     private GameObject activeCrack;
     private int currentPuzzleIndex = 0;
@@ -42,17 +48,24 @@ public class GameManager : MonoBehaviour
     [SerializeField] private HelperRobotMovement helperRobot;
     [SerializeField] private HelperPuzzleDisplay helperPuzzleDisplay;
 
+    [Header("Player Preparation")]
+    [SerializeField] private float preparationDuration = 3f;
+
+    private float preparationTimeRemaining;
+
+    public float PreparationTimeRemaining => preparationTimeRemaining;
+
     private void Start()
     {
         currentState = GameState.WaitingToStart;
     }
 
-    [ContextMenu("Test Start Game")]
+   [ContextMenu("Test Start Game")]
     private void TestStartGame()
     {
         if (Application.isPlaying)
         {
-            Invoke(nameof(StartGame), 5f);
+            BeginPreparation();
         }
     }
 
@@ -161,14 +174,21 @@ public class GameManager : MonoBehaviour
 
         if (currentPuzzleIndex == crackTemplates.Length - 1)
         {
-            currentState = GameState.Victory;
-            countdown.PauseTimer();
+                currentState = GameState.Victory;
+                countdown.PauseTimer();
 
-            Debug.Log("Victory! All puzzles completed!");
-            return;
+                StartCoroutine(PlayVictoryDialogue());
+
+                Debug.Log("Victory! All puzzles completed!");
+                return;
         }
+    }
 
-        StartCoroutine(ProgressToNextPuzzle());
+    private IEnumerator PlayVictoryDialogue()
+    {
+        yield return new WaitUntil(() => activeCrack == null);
+
+        helperDialogue?.PlayDialogue(victoryClip);
     }
 
     private IEnumerator ProgressToNextPuzzle()
@@ -214,6 +234,37 @@ public class GameManager : MonoBehaviour
         }
 
         Debug.Log("Defeat! Time has expired!");
+
+        helperDialogue?.PlayDialogue(defeatClip);
+    }
+
+    public void BeginPreparation()
+    {
+        if (currentState != GameState.WaitingToStart)
+            return;
+
+        currentState = GameState.Preparing;
+
+        StartCoroutine(PreparationRoutine());
+    }
+
+    private IEnumerator PreparationRoutine()
+    {
+        preparationTimeRemaining = preparationDuration;
+
+        while (preparationTimeRemaining > 0f)
+        {
+            preparationTimeRemaining = Mathf.Max(
+                0f,
+                preparationTimeRemaining - Time.deltaTime
+            );
+
+            yield return null;
+        }
+
+        currentState = GameState.WaitingToStart;
+
+        StartGame();
     }
 
 }
