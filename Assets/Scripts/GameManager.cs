@@ -307,4 +307,36 @@ public class GameManager : MonoBehaviour
         StartGame();
     }
 
+    public void RestartGame()
+    {
+        if (currentState != GameState.Victory &&
+            currentState != GameState.Defeat)
+            return;
+
+        StopAllCoroutines();
+
+        // Clear any remaining puzzle objects.
+        helperPuzzleDisplay?.ClearPieces();
+        helperRobot?.ExitAssistanceMode();
+
+        if (activeCrack != null)
+        {
+            activeCrack.SetActive(false);
+            Destroy(activeCrack);
+            activeCrack = null;
+        }
+
+        // Reset game progression.
+        currentPuzzleIndex = 0;
+        completedPuzzleCount = 0;
+
+        // Reset the timers.
+        countdown.ResetTimer();
+        preparationTimeRemaining = 0f;
+
+        currentState = GameState.WaitingToStart;
+
+        Debug.Log("Game Reset!");
+    }
+
 }
