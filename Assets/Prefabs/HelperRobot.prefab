@@ -82,12 +82,22 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::HelperRobotMovement
   currentState: 0
   playerHead: {fileID: 0}
+  helperPuzzleDisplay: {fileID: 0}
+  playerCamera: {fileID: 0}
   sideOffset: 0.8
   forwardOffset: 1.2
   heightOffset: -0.2
   movementSmoothTime: 0.5
   rotationSpeed: 120
-  helperPuzzleDisplay: {fileID: 0}
+  preferredDistance: 1.2
+  preferredAngle: 30
+  angularTolerance: 15
+  distanceTolerance: 0.3
+  verticalOffset: -0.25
+  verticalTolerance: 0.3
+  tagAlongSmoothTime: 0.35
+  tagAlongMaxSpeed: 2.5
+  repositionDelay: 0.75
 --- !u!114 &6982064840606581863
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -101,6 +111,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::HelperPuzzleDisplay
   pieceAnchor: {fileID: 8563535168627309223}
+  randomizeRotations: 1
   columns: 2
   horizontalSpacing: 0.18
   verticalSpacing: 0.18
@@ -276,10 +287,55 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 69a75c265241bf64a81975606d4c3956, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1653437971178896268}
   m_SourcePrefab: {fileID: 100100000, guid: 69a75c265241bf64a81975606d4c3956, type: 3}
+--- !u!4 &4237483528811219642 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -1397468258154305849, guid: 69a75c265241bf64a81975606d4c3956, type: 3}
+  m_PrefabInstance: {fileID: 6221057494039964797}
+  m_PrefabAsset: {fileID: 0}
 --- !u!4 &5899464453656005526 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 69a75c265241bf64a81975606d4c3956, type: 3}
+  m_PrefabInstance: {fileID: 6221057494039964797}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &6493218100703620107 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 885284574531928182, guid: 69a75c265241bf64a81975606d4c3956, type: 3}
+  m_PrefabInstance: {fileID: 6221057494039964797}
+  m_PrefabAsset: {fileID: 0}
+--- !u!1 &6527064984172990764 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: 69a75c265241bf64a81975606d4c3956, type: 3}
+  m_PrefabInstance: {fileID: 6221057494039964797}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &1653437971178896268
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6527064984172990764}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 452f3e773753f06499e37647e4be7b44, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::HelperRobotAnimation
+  hoverAmplitude: 0.025
+  hoverFrequency: 0.8
+  rotor: {fileID: 4237483528811219642}
+  rotorSpeed: 720
+  rotorAxis: {x: 0, y: 1, z: 0}
+  leftArm: {fileID: 9099409794444663776}
+  rightArm: {fileID: 6493218100703620107}
+  armAmplitude: 8
+  armFrequency: 0.6
+  armAxis: {x: 1, y: 0, z: 0}
+--- !u!4 &9099409794444663776 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -6335937766108612707, guid: 69a75c265241bf64a81975606d4c3956, type: 3}
   m_PrefabInstance: {fileID: 6221057494039964797}
   m_PrefabAsset: {fileID: 0}

@@ -4051,7 +4051,10 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 3346993940322313519, guid: ffcda1a57f98b8148a4ac437bb4e3861, type: 3}
       insertIndex: -1
       addedObject: {fileID: 354945699496165625}
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 1689251207838525490, guid: ffcda1a57f98b8148a4ac437bb4e3861, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 2429946430346138267}
   m_SourcePrefab: {fileID: 100100000, guid: ffcda1a57f98b8148a4ac437bb4e3861, type: 3}
 --- !u!114 &637530404285706828 stripped
 MonoBehaviour:
@@ -4069,3 +4072,23 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 3346993940322313519, guid: ffcda1a57f98b8148a4ac437bb4e3861, type: 3}
   m_PrefabInstance: {fileID: 8719299470648002542}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &7957932756970024924 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 1689251207838525490, guid: ffcda1a57f98b8148a4ac437bb4e3861, type: 3}
+  m_PrefabInstance: {fileID: 8719299470648002542}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &2429946430346138267
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7957932756970024924}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 901d081b75ad83c419281d3817c894c2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PuzzleHint
+  scanLines: {fileID: 6446635833950952820}
+  hintInterval: 15
+  hintDuration: 2
