@@ -71,4 +71,11 @@ public class Countdown : MonoBehaviour
 
         UpdateTimerDisplay();
     }
+
+    public void AddTime(float seconds)
+    {
+        if (!isRunning) return;
+
+        timeRemaining += seconds;
+    }
 }
