@@ -852,8 +852,12 @@ PrefabInstance:
       value: 30
       objectReference: {fileID: 0}
     - target: {fileID: 8306078279792047781, guid: 84a89b52a9fb71348abbc77276052ac2, type: 3}
+      propertyPath: hintDuration
+      value: 5
+      objectReference: {fileID: 0}
+    - target: {fileID: 8306078279792047781, guid: 84a89b52a9fb71348abbc77276052ac2, type: 3}
       propertyPath: hintInterval
-      value: 30
+      value: 20
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -2659,8 +2663,12 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 920671547}
     - target: {fileID: 2429946430346138267, guid: 3c799c6c0455c0a4bbf5ce35efd5c1b2, type: 3}
+      propertyPath: hintDuration
+      value: 5
+      objectReference: {fileID: 0}
+    - target: {fileID: 2429946430346138267, guid: 3c799c6c0455c0a4bbf5ce35efd5c1b2, type: 3}
       propertyPath: hintInterval
-      value: 30
+      value: 20
       objectReference: {fileID: 0}
     - target: {fileID: 3412554861725385342, guid: 3c799c6c0455c0a4bbf5ce35efd5c1b2, type: 3}
       propertyPath: _maxSnapDistance
@@ -3278,8 +3286,12 @@ PrefabInstance:
       value: 30
       objectReference: {fileID: 0}
     - target: {fileID: 7209463292098218551, guid: dfb907defa24bcd4e9eb164c82e98660, type: 3}
+      propertyPath: hintDuration
+      value: 5
+      objectReference: {fileID: 0}
+    - target: {fileID: 7209463292098218551, guid: dfb907defa24bcd4e9eb164c82e98660, type: 3}
       propertyPath: hintInterval
-      value: 30
+      value: 20
       objectReference: {fileID: 0}
     - target: {fileID: 7321164074429693719, guid: dfb907defa24bcd4e9eb164c82e98660, type: 3}
       propertyPath: _maxSnapDistance

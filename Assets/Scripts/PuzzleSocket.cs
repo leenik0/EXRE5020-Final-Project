@@ -1,5 +1,7 @@
 using Oculus.Interaction;
 using UnityEngine;
+using Oculus.Interaction;
+using Oculus.Interaction.HandGrab;
 
 [RequireComponent(typeof(AudioSource))]
 [RequireComponent(typeof(SnapInteractable))]
@@ -24,7 +26,9 @@ public class PuzzleSocket : MonoBehaviour
     public void OnPieceSnapped()
     {
         Debug.Log("puzzle snapped!");
+
         if (snapInteractable == null) return;
+
         audioSource.Play();
 
         foreach (IInteractorView interactorView in snapInteractable.SelectingInteractorViews)
@@ -36,6 +40,10 @@ public class PuzzleSocket : MonoBehaviour
                 if (pieceTag != null && pieceTag.getTag() == requiredTag && !hasCorrectPiece)
                 {
                     hasCorrectPiece = true;
+
+                    // Prevent the player from grabbing the piece again
+                    LockPiece(pieceTag.gameObject);
+
                     puzzleManager.addPiece(pieceTag.getTag());
                 }
                 else if (pieceTag != null)
@@ -52,6 +60,19 @@ public class PuzzleSocket : MonoBehaviour
         {
             hasCorrectPiece = false;
             puzzleManager.removePiece();
+        }
+    }
+
+    private void LockPiece(GameObject piece)
+    {
+        foreach (var grab in piece.GetComponentsInChildren<HandGrabInteractable>(true))
+        {
+            grab.enabled = false;
+        }
+
+        foreach (var grab in piece.GetComponentsInChildren<GrabInteractable>(true))
+        {
+            grab.enabled = false;
         }
     }
 }
