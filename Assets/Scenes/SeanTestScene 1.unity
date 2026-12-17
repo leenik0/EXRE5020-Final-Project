@@ -890,7 +890,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!114 &195867662
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2267,6 +2267,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Countdown
   gameDuration: 300
+  timeBonusPrefab: {fileID: 2339269043596660512, guid: fa5784ee2a25fd4449c7c66d45c66994, type: 3}
+  timerTextTarget: {fileID: 1792352439}
   timerText: {fileID: 0}
   onTimerFinished:
     m_PersistentCalls:

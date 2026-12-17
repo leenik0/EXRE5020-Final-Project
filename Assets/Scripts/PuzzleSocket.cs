@@ -41,15 +41,16 @@ public class PuzzleSocket : MonoBehaviour
                 {
                     hasCorrectPiece = true;
 
-                    // Prevent the player from grabbing the piece again
+                    // Lock the piece
                     LockPiece(pieceTag.gameObject);
 
-                    // Reward the player with 10 additional seconds
+                    // Award additional time and show feedback
                     Countdown countdown = FindFirstObjectByType<Countdown>();
 
                     if (countdown != null)
                     {
                         countdown.AddTime(10f);
+                        countdown.ShowTimeBonus(pieceTag.transform.position);
                     }
 
                     puzzleManager.addPiece(pieceTag.getTag());

@@ -7,6 +7,10 @@ public class Countdown : MonoBehaviour
     [Header("Timer Settings")]
     [SerializeField] private float gameDuration = 300f;
 
+    [Header("Time Bonus Feedback")]
+    [SerializeField] private TimeBonusFeedback timeBonusPrefab;
+    [SerializeField] private Transform timerTextTarget;
+
     [Header("UI Reference")]
     [SerializeField] private TextMeshProUGUI timerText;
 
@@ -77,5 +81,18 @@ public class Countdown : MonoBehaviour
         if (!isRunning) return;
 
         timeRemaining += seconds;
+    }
+
+    public void ShowTimeBonus(Vector3 spawnPosition)
+    {
+        if (timeBonusPrefab == null || timerTextTarget == null)
+            return;
+
+        TimeBonusFeedback bonus = Instantiate(
+            timeBonusPrefab,
+            spawnPosition,
+            timerTextTarget.rotation);
+
+        bonus.Play(timerTextTarget);
     }
 }
